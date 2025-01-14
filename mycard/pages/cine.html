@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link href="/mycard/css/styles.css" rel="stylesheet" type="text/css">
+    <link href="/mycard/css/cine.css" rel="stylesheet" type="text/css">
+    <link href="/mycard/mycard/icon/logo.ico" rel="icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="OG:Tittle" content="La Tarjeta de Kemush">
+    <meta name="OG:descripcion" content="Soy Kenneth, alias Kemush. Soy un chico de 16 años con el objectivo de aprender a programar en Python, pero antes no debo de dejar a medias mi curso de html,css y javascript.">
+    <meta name="OG:image" content="https://i.pinimg.com/564x/00/04/29/000429a2f152e0a89af83a2209f6d465.jpg">
+    <title>Cinefilo</title>
+</head>
+<body class="content">
+    <!-------Heading/Navbar--------->
+    <header class="navbar">
+        <nav class="navbar__nav">
+            <ul class="navbar__ul">
+                <li><a class="navbar__item" href="/mycard/index.html">Página Principal</a></li>
+                <li><a class="navbar__item" href="/mycard/pages/form.html">Formulario</a></li>
+                <li><a class="navbar__item" href="/mycard/pages/section.html">Secciones</a></li>
+                <li><a class="navbar__item item--color" href="/mycard/pages/cine.html">Cine</a></li>
+                <li><a class="navbar__item" href="/mycard/pages/table.html">Tablas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!---------------------Main content------------------->
+    <main class="main-content">
+        <section class="multimedia-section">
+            <div class="multimedia-section__container">
+                <audio class="multimedia-section__audio" controls muted loop src="/mycard/audio/cuack.mp3">
+                    Tu navegador no soporta la etiqueta "audio". Por favor, descarga el audio <a href="/mycard/audio/cuack.mp3">aquí</a>.
+                </audio>
+            </div>
+            <div class="multimedia-section__container">
+                <video class="multimedia-section__video" controls loop muted autoplay poster="/mycard/img/fox.jpeg" rel="jpeg" src="/mycard/video/locochon/locovideo.mp4">    
+                    <track src="/video/locochon/subtitles_es.vtt" default kind="captions" srclang="es" label="Español (Latinoaméricano)">
+                    Tu navegador no soporta la etiqueta "video".
+                </video>
+            </div>
+            <div class="multimedia-section__container">
+                <video class="multimedia-section__video" controls loop autoplay muted poster="/mycard/img/fox.jpeg" rel="jpeg" src="/mycard/video/soaring/soavideo.mp4">
+                    <track src="/mycard/video/soaring/subtitles_es.vtt" default kind="captions" srclang="es" label="Español (Latinoaméricano)">
+                    Tu navegador no soporta la etiqueta "video".
+                </video>
+            </div>
+            <div class="multimedia-section__container">
+                <iframe class="multimedia-section__iframe" src="https://www.youtube.com/embed/HVp6byHoKN4" title="emprende programando high"><iframe>
+            </div>
+        </section>
+    </main>
+    <!-----------------------Footer content------------->
+    <footer class="foot"></footer>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link href="/mycard/css/styles.css" rel="stylesheet" type="text/css">
+    <link href="/mycard/css/table.css" rel="stylesheet" type="text/css">
+    <link href="/mycard/icon/logo.ico" rel="icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="OG:Tittle" content="La Tarjeta de Kemush">
+    <meta name="OG:descripcion" content="Soy Kenneth, alias Kemush. Soy un chico de 16 años con el objectivo de aprender a programar en Python, pero antes no debo de dejar a medias mi curso de html,css y javascript.">
+    <meta name="OG:image" content="https://i.pinimg.com/564x/00/04/29/000429a2f152e0a89af83a2209f6d465.jpg">
+    <title>Mi Tarjeta</title>
+</head>
+<body class="content">
+    <!-------Heading/Navbar--------->
+    <header class="navbar">
+        <nav class="navbar__nav">
+            <ul class="navbar__ul">
+                <li><a class="navbar__item" href="/mycard/index.html">Página Principal</a></li>
+                <li><a class="navbar__item" href="/mycard/pages/form.html">Formulario</a></li>
+                <li><a class="navbar__item" href="/mycard/pages/section.html">Secciones</a></li>
+                <li><a class="navbar__item" href="/mycard/pages/cine.html">Cine</a></li>
+                <li><a class="navbar__item item--color" href="/mycard/pages/table.html">Tablas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-----Main content------->
+    <main class="main-content">
+        <!--------Invoice---------->
+        <section class="invoice-section">
+            <div class="invoice-section__div">
+                <h2 class="section__tittle">Factura de compra</h2>
+                <table class="section__table">
+                    <thead class="invoice-section__thead"> 
+                        <tr class="section__tr">
+                            <th class="invoice-section__th">Producto</th>
+                            <th class="invoice-section__th">Unidades</th>
+                            <th class="invoice-section__th">Costo</th>
+                        </tr>
+                    </thead>
+                    <tbody class="invoice-section__body">
+                        <tr class="section__tr">
+                            <td class="section__td">Banana</td>
+                            <td class="section__td">3</td>
+                            <td class="section__td">$2.00</td>
+                        </tr>
+                        <tr class="invoice-section__tr">
+                            <td class="section__td">Manzana</td>
+                            <td class="section__td">10</td>
+                            <td class="section__td">$10.00</td>
+                        </tr>
+                        <tr class="invoice-section__tr">
+                            <td class="section__td">Pera</td>
+                            <td class="section__td">5</td>
+                            <td class="section__td">$5.00</td>
+                        </tr>
+                    </tbody>
+                    <tfoot class="invoice-section__tfoot">
+                        <tr class="section__tr">
+                            <td class="section__td">Total</td>
+                            <td class="section__td" colspan="2">$86.00</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+        <!-------Identification card-------->
+        <section class="identification-section">
+            <div class="identification-section__div">
+                <h2 class="section__tittle">Tarjeta de identificación</h2>
+                <table class="section__table">
+                    <tbody class="identification-section__tbody">
+                        <tr class="section__tr">
+                            <td class="section__td">
+                                <img 
+                                    class="identification-section__imagen"
+                                    loading="lazy" 
+                                    src="/mycard/img/fox.jpeg"
+                                    alt="La imagen no se ha podido cargar"
+                                    rel="jpeg">
+                            </td>
+                            <td class="section__td" colspan="2">Kenneth Jesús Hernández Hernández</td>
+                        </tr>
+                        <tr class="section__tr">
+                            <td class="section__td">Edad: 16</td>
+                            <td class="section__td" colspan="2">Fecha de nacimiento: 16 de octubre del 2008</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+    </main>
+    <!----Pie de Página---->
+    <footer class="pie"></footer>
+</body>
+</html>

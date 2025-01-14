@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link href="/mycard/css/styles.css" rel="stylesheet" type="text/css">
+    <link href="/mycard/css/form.css" rel="stylesheet" type="text/css">
+    <link href="/mycard/icon/logo.ico" rel="icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="OG:Tittle" content="La Tarjeta de Kemush">
+    <meta name="OG:descripcion" content="Soy Kenneth, alias Kemush. Soy un chico de 16 años con el objectivo de aprender a programar en Python, pero antes no debo de dejar a medias mi curso de html,css y javascript.">
+    <meta name="OG:image" content="https://i.pinimg.com/564x/00/04/29/000429a2f152e0a89af83a2209f6d465.jpg">
+    <title>Formulario</title>
+</head>
+<body class="content">
+    <!-------Heading/Navbar--------->
+    <header class="navbar">
+        <nav class="navbar__nav">
+            <ul class="navbar__ul">
+                <li><a class="navbar__item" href="/mycard/index.html">Página Principal</a></li>
+                <li><a class="navbar__item item--color" href="/mycard/pages/form.html">Formulario</a></li>
+                <li><a class="navbar__item" href="/mycard/pages/section.html">Secciones</a></li>
+                <li><a class="navbar__item" href="/mycard/pages/cine.html">Cine</a></li>
+                <li><a class="navbar__item" href="/mycard/pages/table.html">Tablas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-----------------------Main Content------------------------>
+    <main class="main-content">
+        <!----------------------Basic information form---------->
+        <section class="form-section">
+            <form class="form-section__form">
+                <h2 class="form-section__h2">Formulario de contacto</h2>
+                <fieldset class="form-section__fieldset">
+                    <legend class="form-section__legend">Información Básica</legend>
+                    <label class="form-section__label">Nombre
+                        <input class="form-section__input" type="text" placeholder="Kenneth Jesús" required>
+                    </label>
+                    <label class="form-section__label">Apellidos
+                        <input class="form-section__input" type="text" placeholder="Hernández Hernández" required>
+                    </label>
+                    <label class="form-section__label">Correo Electronico
+                        <input class="form-section__input" type="email" placeholder="ejemplo@gmail.com" required>
+                    </label>
+                    <label class="form-section__label">Sexo
+                        <select class="form-section__select input--gender-selection" name="type-of-user">
+                            <option value="user1">Hombre</option>
+                            <option value="user2">Mujer</option>
+                            <option value="user3">Terrenaitor</option>
+                        </select>
+                    </label>
+                    <label class="form-section__label">Edad
+                        <input class="form-section__input input--number-selection" type="number" min="1" max="99" placeholder="15" required>
+                    </label>
+                </fieldset>
+                <!-------------Menssage form------------>
+                <fieldset class="form-section__fieldset">
+                    <legend class="form-section__legend">Mensaje</legend>
+                    <label class="form-section__label">Asunto
+                        <input type="text" class="form-section__input" placeholder="Trabajo de la escuela" required>
+                    </label>
+                    <label class="form-section__label">Referente
+                        <input type="text" class="form-section__input" placeholder="Francisco Kevin Lopez Zamora" required>
+                    </label>
+                    <label class="form-section__label">Mensaje
+                        <textarea class="form-section__textarea" placeholder="Deja tu mensaje" rows="5" required></textarea>
+                    </label>
+                    <label class="form-section__label">Aceptas las Condiciones de Uso y el Aviso de Privacidad
+                        <input type="checkbox" required>
+                    </label>
+                    <input class="form-section__submit" type="submit">
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <!---------------------Pie de página------------>
+    <footer class="foot"></footer>
+</body>
+</html>

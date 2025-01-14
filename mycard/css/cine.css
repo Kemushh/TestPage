@@ -1,0 +1,19 @@
+.content {
+    background: #cfcfcf;
+}
+
+/**Principal**/
+.multimedia-section__audio {
+    width: 100%;
+}
+
+.multimedia-section__video {
+    width: 500px;
+    margin-left: 35%;
+}
+
+.multimedia-section__iframe {
+    height: 300px;
+    width: 500px;
+    margin-left: 35%;
+}

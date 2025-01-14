@@ -1,0 +1,88 @@
+.content {
+    background-image: url("https://i.redd.it/bk0bvw605n671.png");
+    height: 1500px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/**Main content**/
+.form-section__form {
+    width: 1000px;
+    height: 800px;
+    background: #212121;
+    margin: auto;
+    box-shadow: 4px 4px 4px 6px #010101;
+}
+
+.form-section__h2 {
+    color: #efefef;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.form-section__fieldset {
+    color: #efefef;
+    margin: 15px;
+    border-radius: 12px;
+}
+
+.form-section__legend {
+    padding: 0px 5px;
+}
+
+.form-section__label {
+    color: #efefef;
+    font-size: 15px;
+}
+
+.form-section__input, .form-section__textarea, .form-section__select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 12px;
+    border: none;
+    border-left: 4px solid #efefef;
+    border-radius: 9px;
+    font-size: 15px;
+    margin: 3px 0px 15px 0px;
+}
+
+:is(.form-section__input, .form-section__textarea, .form-section__select):hover {
+    background: #cfcfcf;
+    border-left: 4px solid #dfdfdf;
+}
+
+.input--number-selection  {
+    margin: 0 5px 0 5px;
+    width: 80px;
+}
+
+.input--gender-selection {
+    margin: 0 5px 0;
+    width: 100px;
+}
+
+.form-selection__textarea {
+    padding: 10px 12px;
+    resize: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.form-selection__checkbox {
+    margin: 0 20px 0 0;
+}
+
+.form-section__submit {
+    margin: 0 0 10px 15px;
+    border-radius: 8px;
+    background: #efefef;
+}
+
+.form-section__submit:hover {
+    background-color: #cfcfcf;
+}
+
+/**Pie de página**/
+.foot {
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(to top, #000, transparent);
+}

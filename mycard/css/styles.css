@@ -1,0 +1,27 @@
+.content {
+    margin: 0;
+}
+
+/****Navbar****/
+.navbar__ul {
+    background: #0e0e0e;
+    margin-top: 0;
+    margin-bottom: 40px;
+    list-style: none;
+}
+
+.navbar__item{
+    color: #cfcfcf;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+}
+
+.navbar__item:hover {
+    font-size: 17px;
+    color: #f44;
+}
+
+.item--color {
+    color: #c00;
+}
+
