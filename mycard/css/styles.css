@@ -3,25 +3,34 @@
 }
 
 /****Navbar****/
-.navbar__ul {
+.navbar {
+    margin: 0 0 15px 0;
     background: #0e0e0e;
-    margin-top: 0;
-    margin-bottom: 40px;
-    list-style: none;
+    height: 60px;
 }
 
-.navbar__item{
+.navbar__ul {
+    padding: 20px;
+    margin: 0;
+}
+
+.navbar__li {
+    display: inline;
+    list-style: none;
+    padding: 10px;
+}
+
+.navbar__a{
     color: #cfcfcf;
     font-family: Arial, Helvetica, sans-serif;
     text-decoration: none;
 }
 
-.navbar__item:hover {
-    font-size: 17px;
+.navbar__a:hover {
     color: #f44;
 }
 
-.item--color {
+.a--color {
     color: #c00;
 }
 

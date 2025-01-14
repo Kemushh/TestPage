@@ -1,19 +1,26 @@
 .content {
     background: #cfcfcf;
+    height: 1100px;
 }
 
 /**Principal**/
+.multimedia-section__container {
+    width: 800px;
+    margin: auto;
+}
+
 .multimedia-section__audio {
-    width: 100%;
+    width: 80%;
+    margin: 25px 10%;
 }
 
 .multimedia-section__video {
     width: 500px;
-    margin-left: 35%;
+    margin: 0 19%;
 }
 
 .multimedia-section__iframe {
     height: 300px;
     width: 500px;
-    margin-left: 35%;
+    margin: 0 19%;
 }
