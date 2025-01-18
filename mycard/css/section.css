@@ -1,13 +1,14 @@
 .content {
     background-image: url(https://img.freepik.com/fotos-premium/arte-pixeles-que-representa-vibrante-pared-ladrillo-adornada-numerosas-piedras-pequenas_811279-40866.jpg);
     font-family: sans-serif;
+    height: 1200px;
 }
 
 /**Página principal**/
 .main-content {
     background: #f7ca81;
     width: 1300px;
-    height: 800px;
+    height: 1000px;
     position: absolute;
     left: 50px;
     border-radius: 6px;
@@ -17,7 +18,7 @@
 .additional-content {
     background: #f7ca81;
     width: 450px;
-    height: 800px;
+    height: 1000px;
     position: absolute;
     right: 50px;
     border-radius: 6px;
@@ -27,13 +28,13 @@
 .fruits-article, .vegetables-article, .met-article {
     background: #f6c372;
     width: 90%;
-    height: 320px;
+    height: 420px;
     margin: auto;
     border-radius: 10px;
 }
 
 .article--height {
-    height: 730px;
+    height: 930px;
 }
 
 .sections__h1-2 {

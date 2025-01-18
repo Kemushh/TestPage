@@ -1,5 +1,7 @@
 .content {
     margin: 0;
+    position: relative;
+    height: 1500px;
 }
 
 /****Navbar****/
@@ -24,6 +26,7 @@
     color: #cfcfcf;
     font-family: Arial, Helvetica, sans-serif;
     text-decoration: none;
+    transition: color 0.2s cubic-bezier(.6,.01,.38,.98);
 }
 
 .navbar__a:hover {
@@ -34,3 +37,51 @@
     color: #c00;
 }
 
+/**Footer content**/
+.footer-content {
+    height: 80px;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: #0e0e0e;
+}
+
+.footer-content__div {
+    width: 200px;
+    margin: 30px;
+}
+
+.footer-content__p {
+    color: #cfcfcf;
+    transition: color 0.4s cubic-bezier(.6,.01,.38,.98);
+}
+
+.footer-content__p:hover {
+    color: #efefef;
+}
+
+.footer-content__ul {
+    list-style: none;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    margin: 0 10px;
+}
+
+.footer-content__li {
+    display: inline-block;
+}
+
+.footer-content__img {
+    width: 30px;
+    margin: 0 10px;
+    padding: 10px;
+    border: 1px solid #0e0e0e;
+    border-radius: 6px;
+    transition: border 0.6s cubic-bezier(.6,.01,.38,.98);
+}
+
+.footer-content__img:hover {
+    border: 1px solid #cfcfcf;
+    border-radius: 6px;
+}
