@@ -1,0 +1,139 @@
+body {
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/**Main Navbar**/
+.header-content {
+    width: 100%;
+}
+
+.main-navbar {
+    background-color: #6af;
+    min-height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-navbar__ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-navbar__li {
+    display: inline-block;
+    margin: 0 8px;
+}
+
+.main-navbar__a {
+    color: #f0f0f0;
+    text-decoration: none;
+}
+
+/**Main Wrapper**/
+.main-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-between;
+    gap: 15px;
+    max-width: 1500px;
+}
+
+.aside-content,
+.aside-navbar,
+.main-content {
+    height: 100vh;
+    background-color: #fff;
+    margin: 5px;
+    overflow: auto;
+}
+
+.aside-navbar {
+    flex-basis: 180px;
+    flex-grow: 1;
+}
+
+.aside-navbar__h2 {
+    text-align: center;
+}
+
+.aside-navbar__ul {
+    text-align: center;
+    list-style: none;
+    font-size: 20px;
+    margin: 0;
+    padding: 0;
+}
+
+.aside-navbar__a {
+    text-decoration: none;
+    color: #0e0e0e;
+}
+
+.aside-navbar__a:hover {
+    border-bottom: #0e0e0e solid 2px;
+}
+
+.main-content {
+    flex-basis: 600px;
+    flex-grow: 1;
+}
+
+.main-content__h1 {
+    text-align: center;
+}
+
+.style__p {
+    margin: 30px;
+}
+
+.aside-content {
+    flex-basis: 300px;
+    flex-grow: 1;
+}
+
+.aside-content__h2 {
+    text-align: center;
+}
+
+/**Footer content**/
+.footer-content {
+    background-color: #0e0e0e;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.p--footer {
+    color: #f0f0f0;
+}
+
+@media screen and (max-width: 1000px) {
+    .main-wrapper {
+        flex-direction: column;
+    }
+    .aside-navbar {
+        flex-basis: auto;
+        height: auto;
+    }
+    .aside-navbar__ul {
+        margin: 12px;
+    }
+    .main-content {
+        flex-basis: auto;
+        height: auto;
+    }
+    .aside-content {
+        flex-basis: auto;
+        height: auto;
+    }
+}

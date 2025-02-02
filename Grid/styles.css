@@ -1,0 +1,22 @@
+.grid-container {
+    height: 100%;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(6,minmax(400px, 1fr));
+    grid-template-rows: repeat(10, minmax(300px, 400px));
+    grid-auto-rows: minmax(300px, 400px);
+}
+
+.grid-item {
+    border: 1px solid #000;
+    text-align: center;
+}
+
+.special {
+    background: #48e;
+    grid-area: 2/2/span 2/span 2;
+}
+
+.special h2 {
+    color: #e0e0e0;
+}
