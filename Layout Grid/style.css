@@ -21,6 +21,9 @@ header {
     margin-bottom: 20px;
     grid-template-columns: minmax(90px,150px) minmax(500px,1fr) minmax(150px,300px);
     grid-template-rows: 1fr;
+    grid-template-areas:
+    "nav main aside"
+    ;
     text-align: center;
     gap: 10px;
 }
@@ -43,6 +46,15 @@ nav, aside {
     height: 100vh;
 }
 
+nav {
+    grid-area: nav;
+}
+
+aside {
+    grid-area: aside;
+}
+
 main {
     min-height: 100vh;
+    grid-area: main;
 }
