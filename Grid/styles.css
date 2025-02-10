@@ -20,3 +20,19 @@
 .special h2 {
     color: #e0e0e0;
 }
+
+.grid-item:nth-child(25) {
+    background: #bebebe;
+    grid-area: 5/4/span 2/span 2;
+    display: grid;
+    grid-template-columns: subgrid;
+    grid-template-rows: subgrid;
+}
+
+.subgrid-item {
+    background: #f48;
+}
+
+body {
+    margin: 0;
+}
