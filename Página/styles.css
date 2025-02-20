@@ -76,6 +76,10 @@ body, ul, li, div, html {
 
 /**----- Header Queries -----**/
 
-@container header (min-width: 600px){}
+@container header (min-width: 600px){
+    .header_nav-link {
+        color: red;
+    }
+}
 
 /**----- Header Ends -----**/
