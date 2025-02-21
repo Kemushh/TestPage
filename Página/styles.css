@@ -1,6 +1,6 @@
 body {
     background-color: #e2eaff;
-    font-family: montserrat;
+    font-family: sans-serif;
     color: #101632dd;
     display: flex;
     flex-direction: column;
@@ -18,13 +18,14 @@ body, ul, li, div, html {
     width: 100%;
     display: flex;
     align-items: center;
+    justify-content: space-between;
     container-type: inline-size;
     container-name: header;
 }
 
 .header__label-checkbox {
     font-size: 100px;
-    font-weight: 700;
+    font-weight: 500;
     color: #48e;
     position: absolute;
     right: 10px;
@@ -39,9 +40,10 @@ body, ul, li, div, html {
     position: absolute;
     background: #fff;
     width: 100%;
-    height: 100vh;
+    height: 80vh;
     top: 0;
     z-index: -1;
+    border-bottom: 1px solid #000;
 }
 
 .header__input-checkbox:checked ~ .header__nav {
@@ -52,7 +54,7 @@ body, ul, li, div, html {
 
 .header__logo-img {
     max-width: 100%;
-    width: 80px;
+    width: 68px;
     margin-left: 10px;
 }
 
@@ -76,10 +78,101 @@ body, ul, li, div, html {
 
 /**----- Header Queries -----**/
 
-@container header (min-width: 600px){
-    .header_nav-link {
-        color: red;
+@container header (min-width: 640px){
+    body {
+        flex-direction: row;
+    }
+
+    .header {
+        justify-content: space-between;
+    }
+
+    .header__label-checkbox {
+        display: none;
+    }
+
+    .header__nav {
+        display: block;
+        position: static;
+        width: auto;
+        height: auto;
+        z-index: 1;
+        border: 0 solid #000;
+    }
+
+    .header__nav-list {
+        display: inline;
+        position: static;
+        list-style: none;
+    }
+
+    .header__nav-item {
+        display: inline-block;
+    }
+
+    .header__nav-list {
+        display: flex;
+        height: auto;
+        flex-direction: row;
+        gap: 10px;
+        margin-right: 12px;
     }
 }
 
 /**----- Header Ends -----**/
+
+
+
+/**----- Main content ----**/
+aside,main {
+    background: #fff;
+    overflow: auto;
+    width: 100%;
+    margin: 0 10px;
+    padding: 10px;
+}
+
+.main-wrapper {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    container-type: inline-size;
+    container-name: Main;
+    margin: 10px 0;
+    z-index: -2;
+}
+
+.main__nav-list {
+    list-style: none;
+}
+
+.main__nav-item {
+    margin: 10px;
+    text-align: center;
+}
+
+.main__nav-link {
+    text-decoration: none;
+    color: #48e;
+}
+
+.main__content {
+    min-height: 100vh;
+}
+
+.main__p {
+    text-wrap: pretty;
+}
+
+h1, .main__h2 {
+    text-align: center;
+}
+
+/**----- Main queries -----**/
+
+@container main (min-width: 640px){
+
+}
+
+/**----- Main ends -----**/
