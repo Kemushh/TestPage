@@ -11,6 +11,14 @@ body, ul, li, div, html {
     padding: 0;
 }
 
+@media screen and (min-width: 700px) {
+    body {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
 /**----- Header Content -----**/
 .header {
     background: #fff;
@@ -40,9 +48,9 @@ body, ul, li, div, html {
     position: absolute;
     background: #fff;
     width: 100%;
-    height: 80vh;
-    top: 0;
-    z-index: -1;
+    height: 60vh;
+    top: 5em;
+    z-index: 10;
     border-bottom: 1px solid #000;
 }
 
@@ -78,10 +86,7 @@ body, ul, li, div, html {
 
 /**----- Header Queries -----**/
 
-@container header (min-width: 640px){
-    body {
-        flex-direction: row;
-    }
+@container header (min-width: 700px){
 
     .header {
         justify-content: space-between;
@@ -126,7 +131,6 @@ body, ul, li, div, html {
 /**----- Main content ----**/
 aside,main {
     background: #fff;
-    overflow: auto;
     width: 100%;
     margin: 0 10px;
     padding: 10px;
@@ -138,9 +142,14 @@ aside,main {
     flex-wrap: wrap;
     gap: 10px;
     container-type: inline-size;
-    container-name: Main;
+    container-name: main;
     margin: 10px 0;
-    z-index: -2;
+    z-index: 5;
+    width: 100%;
+} 
+
+.main__nav {
+    align-self: flex-start;
 }
 
 .main__nav-list {
@@ -157,6 +166,10 @@ aside,main {
     color: #48e;
 }
 
+.main__nav-link:hover {
+    border-bottom: 1px solid #48e;
+}
+
 .main__content {
     min-height: 100vh;
 }
@@ -169,10 +182,83 @@ h1, .main__h2 {
     text-align: center;
 }
 
+.main__aside {
+    align-self: flex-start;
+}
+
 /**----- Main queries -----**/
 
-@container main (min-width: 640px){
+@media screen and (min-width: 700px) {
+    .main-wrapper {
+        flex-wrap: nowrap;
+        width: 1200px;
+    }
+}
 
+@container main (min-width: 700px) {
+    aside, main {
+        margin: 0;
+    }
+
+    aside {
+        position: sticky;
+        top: 10px;
+    }
+
+    .main__nav {
+        width: 380px;
+    }
+
+    .main__aside {
+        width: 600px;
+    }
 }
 
 /**----- Main ends -----**/
+
+
+
+/**----- Footer content -----**/
+footer {
+    width: 100%;
+    height: auto;
+    padding: 8px 0 20px 0;
+    background: #fff;
+    container-type: inline-size;
+    container-name: footer;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.footer__info {
+    margin-bottom: 40px;
+}
+
+.footer__list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer__link {
+    text-decoration: none;
+    color: #48e;
+}
+
+.footer__link:hover {
+    border-bottom: 1px solid #48e;
+}
+
+/**----- Footer queries -----**/
+
+@media screen and (min-width: 700px) {
+    footer {
+        flex-direction: row;
+        justify-content: space-around;
+    }
+}
+
+/**----- Footer ends -----**/
