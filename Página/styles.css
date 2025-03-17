@@ -105,17 +105,13 @@ body, ul, li, div, html {
         border: 0 solid #000;
     }
 
-    .header__nav-list {
-        display: inline;
-        position: static;
-        list-style: none;
-    }
-
     .header__nav-item {
         display: inline-block;
     }
 
     .header__nav-list {
+        position: static;
+        list-style: none;
         display: flex;
         height: auto;
         flex-direction: row;
@@ -129,7 +125,7 @@ body, ul, li, div, html {
 
 
 /**----- Main content ----**/
-aside,main {
+aside,main, .profile-wrapper {
     background: #fff;
     width: 100%;
     margin: 0 10px;
@@ -170,21 +166,15 @@ aside,main {
     border-bottom: 1px solid #48e;
 }
 
-.main__content {
+.profile-wrapper {
     min-height: 100vh;
 }
 
-.main__p {
-    text-wrap: pretty;
-}
-
-h1, .main__h2 {
+h1 {
     text-align: center;
 }
 
-.main__aside {
-    align-self: flex-start;
-}
+
 
 /**----- Main queries -----**/
 
