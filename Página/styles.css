@@ -174,7 +174,18 @@ h1 {
     text-align: center;
 }
 
+.profile-wrapper {
+    display: flex;
+    flex-flow: column;
+}
 
+.profiel__img-container {
+    
+}
+
+.profile__img {
+    width: 100%;
+}
 
 /**----- Main queries -----**/
 
