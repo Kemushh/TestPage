@@ -168,23 +168,90 @@ aside,main, .profile-wrapper {
 
 .profile-wrapper {
     min-height: 100vh;
+    display: flex;
+    flex-flow: column;
 }
 
 h1 {
     text-align: center;
 }
 
-.profile-wrapper {
-    display: flex;
-    flex-flow: column;
-}
-
-.profiel__img-container {
-    
-}
-
 .profile__img {
     width: 100%;
+}
+
+.profile__description {
+    padding: 8px;
+}
+
+.profile__description p {
+    text-wrap: pretty;
+}
+
+
+.profile__skill-container p {
+    margin: 0;
+}
+
+.profile__skill-container {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+    gap: 6px;
+}
+
+.profile__skill-bar {
+    border: 1px solid #000;
+    border-radius: 18px;
+    padding: 3px;
+    width: 70%;
+}
+
+.profile__bar {
+    background-color: #48e;
+    border-radius: 18px;
+    padding: 2px;
+}
+
+.profile__bar p {
+    margin: 0 0 0 5px;
+    color: #e2eaff;
+}
+
+.bar-html {
+    width: 87%;
+}
+
+.bar-css {
+    width: 90%;
+}
+
+.bar-js {
+    width: 40%;
+}
+
+.bar-voley {
+    width: 20%;
+}
+
+.bar-muay {
+    width: 38%;
+}
+
+.bar-fa {
+    width: 30%;
+}
+
+.bar-draw {
+    width: 8%;
+}
+
+.bar-english {
+    width: 40%;
+}
+
+.bar-chess {
+    width: 8%;
 }
 
 /**----- Main queries -----**/
@@ -212,6 +279,21 @@ h1 {
 
     .main__aside {
         width: 600px;
+    }
+
+    .profile__skill-container {
+        justify-content: space-between;
+    }
+
+    .profile__img-container {
+        max-width: 100%;
+        max-height: 400px;
+    }
+
+    .profile__img {
+        object-fit: cover;
+        object-position: 0 34%;
+        height: 100%;
     }
 }
 
