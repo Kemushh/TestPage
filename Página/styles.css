@@ -4,9 +4,10 @@ body {
     color: #101632dd;
     display: flex;
     flex-direction: column;
+    gap: 10px;
 }
 
-body, ul, li, div, html {
+body, ul, li, div, html, main, section {
     margin: 0;
     padding: 0;
 }
@@ -125,7 +126,7 @@ body, ul, li, div, html {
 
 
 /**----- Main content ----**/
-aside,main, .profile-wrapper {
+aside, .profile-wrapper {
     background: #fff;
     width: 100%;
     margin: 0 10px;
@@ -139,13 +140,12 @@ aside,main, .profile-wrapper {
     gap: 10px;
     container-type: inline-size;
     container-name: main;
-    margin: 10px 0;
     z-index: 5;
     width: 100%;
 } 
 
 .main__nav {
-    align-self: flex-start;
+    align-self: self-start;
 }
 
 .main__nav-list {
@@ -259,26 +259,41 @@ h1 {
 @media screen and (min-width: 700px) {
     .main-wrapper {
         flex-wrap: nowrap;
-        width: 1200px;
+        width: 1400px;
+        background: transparent;
+    }
+
+    body {
+        gap: 20px;
     }
 }
 
 @container main (min-width: 700px) {
-    aside, main {
-        margin: 0;
-    }
-
     aside {
         position: sticky;
         top: 10px;
+        margin: 0;
+        padding: 0;
     }
 
     .main__nav {
-        width: 380px;
+        width: 200px;
+        border-radius: 15px;
+        box-shadow: 1px 4px 8px;
     }
 
-    .main__aside {
-        width: 600px;
+    .profile-wrapper {
+        flex-flow: row;
+        min-height: initial;
+        background: transparent;
+    }
+
+    .profile__data {
+        background: #F8f8f8;
+        width: 100%;
+        padding: 8px;
+        border-radius: 0 15px 15px 0;
+        box-shadow: 1px 4px 8px;
     }
 
     .profile__skill-container {
@@ -286,18 +301,32 @@ h1 {
     }
 
     .profile__img-container {
-        max-width: 100%;
-        max-height: 400px;
+        height: 100%;
     }
 
     .profile__img {
         object-fit: cover;
-        object-position: 0 34%;
+        object-position: 25% 0;
         height: 100%;
+        width: 30vw;
+        border-radius: 15px 0 0 15px;
+        box-shadow: 1px 4px 8px;
     }
 }
 
 /**----- Main ends -----**/
+
+
+
+/**----- Portfolio content -----**/
+.portfolio-wrapper {
+    background: #f8f8f8;
+    margin: 0 10px;
+    padding: 10px;
+}
+
+/**----- Portfolio queries -----**/
+/**----- Portfolio ends -----**/
 
 
 
