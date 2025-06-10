@@ -1,0 +1,75 @@
+body {
+    padding: 10px;
+}
+
+.div-container {
+    width: 100%;
+    height: 100px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #000;
+    padding: 3px;
+}
+
+.div-item {
+    width: 10%;
+    height: 80%;
+    background: #48e;
+}
+
+.a {
+    animation-name: animation1;
+    animation-duration: 5s;
+    animation-fill-mode: forwards;
+    animation-delay: 2s;
+}
+
+.b {
+    animation-name: animation2;
+    animation-duration: 5s;
+    animation-fill-mode: both;
+    animation-delay: 2s;
+}
+
+.c {
+    animation-name: animation3;
+    animation-duration: 5s;
+    animation-fill-mode: backwards;
+    animation-delay: 2s;
+}
+
+@keyframes animation1 {
+    0% {
+        background: #f00;
+        width: 10%;
+    }
+    50% {
+        background: #ff8;
+    }
+    100% {
+        background: #088;
+        width: 100%;
+    }
+}
+
+@keyframes animation2 {
+    0% {
+        width: 10%;
+        background: #f00;
+    }
+    100% {
+        width: 100%;
+        background: #ff2;
+    }
+}
+
+@keyframes animation3 {
+    0% {
+        width: 10%;
+    }
+    100% {
+        width: 100%;
+        background: #ff2;
+    }
+}

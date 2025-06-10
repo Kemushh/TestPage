@@ -1,0 +1,40 @@
+body {
+    padding: 0;
+    margin: 0;
+}
+
+.img {
+    width: 100vw;
+    height: 100vh;
+    background-image: url("img/start-button.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.img:hover {
+    animation-name: animation;
+    animation-duration: 1s;
+}
+
+@keyframes animation {
+    0% {
+        background-image: url("img/ken/ken-sprite-0.png");
+        background-size: 16em;
+    }
+    25% {
+        background-image: url("img/ken/ken-sprite-1.png");
+        background-size: 16em;
+    }
+    50% {
+        background-image: url("img/ken/ken-sprite-2.png");
+        background-size: 16em;
+    }
+    75% {
+        background-image: url("img/ken/ken-sprite-3.png");
+        background-size: 16em;
+    }
+    100% {
+        background-image: url("img/ken/ken-sprite-4.png");
+        background-size: 16em;
+    }
+}
