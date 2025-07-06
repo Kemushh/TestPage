@@ -351,6 +351,11 @@ h1 {
     box-shadow: 1px 6px 8px;
 }
 
+.portfolio__project:hover {
+    background: linear-gradient(#ccc1, #ccc1), url(img/fox.jpeg);
+    background-position: center 38%;
+}
+
 .portfolio__project h3 {
     text-align: center;
 }

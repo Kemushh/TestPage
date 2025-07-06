@@ -1,0 +1,40 @@
+body {
+    height: 200vh;
+    display: flex;
+    justify-content: center;
+}
+
+h2 {
+    position: fixed;
+}
+
+a {
+    position: fixed;
+    top: 60px;
+}
+
+.container-bar {
+    width: 90%;
+    height: 80px;
+    position: fixed;
+    top: 100px;
+    border: 1px solid #000;
+}
+
+.bar {
+    width: 10px;
+    height: 100%;
+    background-color: #48e;
+    animation-name: animacion;
+    animation-fill-mode: both;
+    animation-timeline: scroll();
+}
+
+@keyframes animacion {
+    0% {
+        width: 10px;
+    }
+    100% {
+        width: 100%;
+    }
+}

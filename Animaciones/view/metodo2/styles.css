@@ -1,0 +1,52 @@
+body {
+    height: 220vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1, a {
+    position: fixed;
+    z-index: 10;
+}
+
+h1 {
+    top: 60px;
+}
+
+a {
+    top: 120px;
+}
+
+div {
+    z-index: 20;
+}
+
+.activador {
+    width: 50px;
+    height: 50px;
+    background-color: #0e0e0e;
+    view-timeline: --viewport block;
+}
+
+.animado {
+    width: 50px;
+    height: 50px;
+    background-color: #48e;
+    animation-name: change-color;
+    animation-timeline: --viewport;
+    position: fixed;
+    top: 15em;
+    left: 0;
+}
+
+@keyframes change-color {
+    from {
+        background-color: #48e;
+        width: 50px;
+    }
+    to {
+        background-color: #fae;
+        width: 100%;
+    }
+}

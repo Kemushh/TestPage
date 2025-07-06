@@ -1,0 +1,60 @@
+div, h1, body, html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0e0e0e;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.text {
+    color: #f0f0f0;
+    overflow: hidden;
+    letter-spacing: 5px;
+    width: 0;
+    height: auto;
+    text-spacing-trim: 10px;
+    animation: typewrite 0.9s both steps(7);
+    position: relative;
+}
+
+.text::selection {
+    background: transparent;
+}
+
+.text::before {
+    content: '';
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 100%;
+    right: 0;
+    animation: parpadear 1s both infinite;
+}
+
+@keyframes typewrite {
+    0% {
+        width: 0;
+    }
+    100% {
+        width: 100%;
+    }
+}
+
+@keyframes parpadear {
+    0% {
+        background: transparent;
+    }
+    50% {
+        background: #f0f0f0;
+    }
+    100% {
+        background: transparent;
+    }
+}
