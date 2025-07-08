@@ -28,6 +28,8 @@ a {
     animation-name: animacion;
     animation-fill-mode: both;
     animation-timeline: scroll();
+    animation-range-start: cover 10%;
+    animation-range-end: cover 60%;
 }
 
 @keyframes animacion {

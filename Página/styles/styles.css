@@ -22,14 +22,15 @@ body, ul, li, div, html, main, section, h2, h3 {
 
 /**----- Header Content -----**/
 .header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
     background: #fff;
     height: 80px;
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    container-type: inline-size;
-    container-name: header;
 }
 
 .header__label-checkbox {
@@ -49,16 +50,21 @@ body, ul, li, div, html, main, section, h2, h3 {
     position: absolute;
     background: #fff;
     width: 100%;
-    height: 60vh;
+    height: 100vh;
     top: 5em;
     z-index: 10;
     border-bottom: 1px solid #000;
 }
 
 .header__input-checkbox:checked ~ .header__nav {
+    animation: reveal-header .4s both;
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+html:has(.header__input-checkbox:checked) {
+    overflow-y: hidden;
 }
 
 .header__logo-img {
@@ -77,8 +83,10 @@ body, ul, li, div, html, main, section, h2, h3 {
 }
 
 .header__nav-link {
-    text-decoration: none;
+    border-bottom: 1px solid transparent;
     color: #48e;
+    text-decoration: underline transparent;
+    transition: text-decoration .3s;
 }
 
 .header__nav-link:hover {
@@ -87,10 +95,11 @@ body, ul, li, div, html, main, section, h2, h3 {
 
 /**----- Header Queries -----**/
 
-@container header (min-width: 700px){
-
+@media screen and (min-width: 700px){
     .header {
-        justify-content: space-between;
+        animation: hidden-header both;
+        animation-timeline: scroll();
+        animation-range: cover 0% cover 20%;
     }
 
     .header__label-checkbox {
@@ -111,13 +120,25 @@ body, ul, li, div, html, main, section, h2, h3 {
     }
 
     .header__nav-list {
-        position: static;
         list-style: none;
         display: flex;
         height: auto;
         flex-direction: row;
         gap: 10px;
-        margin-right: 12px;
+        padding-right: 10px;
+        animation: change-list both;
+        animation-timeline: scroll();
+        animation-range: cover 0% cover 20%;
+    }
+
+    .header__nav-link {
+        color: inherit;
+    }
+
+    .header__logo-img {
+        animation: hidden-img both;
+        animation-timeline: scroll();
+        animation-range: cover 0% cover 20%;
     }
 }
 
@@ -142,6 +163,7 @@ aside, .profile-wrapper, .portfolio-wrapper {
     container-name: main;
     z-index: 5;
     width: 100%;
+    animation: reveal-elements 0.6s both
 } 
 
 .main__nav {
@@ -160,6 +182,8 @@ aside, .profile-wrapper, .portfolio-wrapper {
 .main__nav-link {
     text-decoration: none;
     color: #48e;
+    border-bottom: 1px solid transparent;
+    transition: border-bottom .3s;
 }
 
 .main__nav-link:hover {
@@ -261,6 +285,7 @@ h1 {
         flex-wrap: nowrap;
         width: 1400px;
         background: transparent;
+        
     }
 
     body {
@@ -271,9 +296,10 @@ h1 {
 @container main (min-width: 700px) {
     aside {
         position: sticky;
-        top: 10px;
+        top: 50px;
         margin: 0;
         padding: 0;
+        
     }
 
     .main__nav {
@@ -328,6 +354,9 @@ h1 {
     height: 32rem;
     gap: 12px;
     width: auto;
+    animation: reveal-elements both;
+    animation-timeline: scroll();
+    animation-range: cover 0% cover 80%;
 }
 
 .portfolio-wrapper h2, .portfolio__project-name {
@@ -345,14 +374,16 @@ h1 {
 
 .portfolio__project {
     width: 100%;
-    background: linear-gradient(#0005,#0005), url(img/fox.jpeg);
+    background: linear-gradient(#0005,#0005), url(../img/fox.jpeg);
     background-position: center 38%;
     border-radius: 8px;
     box-shadow: 1px 6px 8px;
+    animation: reveal-proyects both;
+    animation-timeline: scroll();
 }
 
 .portfolio__project:hover {
-    background: linear-gradient(#ccc1, #ccc1), url(img/fox.jpeg);
+    background: linear-gradient(#0000, #0000), url(../img/fox.jpeg);
     background-position: center 38%;
 }
 
@@ -394,6 +425,9 @@ footer {
     display: flex;
     align-items: center;
     flex-direction: column;
+    animation: reveal-elements both;
+    animation-timeline: scroll();
+    animation-range: cover 0% cover 80%;
 }
 
 .footer__info {
@@ -410,6 +444,8 @@ footer {
 
 .footer__link {
     text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-bottom .3s;
     color: #48e;
 }
 
@@ -427,3 +463,71 @@ footer {
 }
 
 /**----- Footer ends -----**/
+
+
+
+/**----- ANIMATIONS -----**/
+
+@keyframes reveal-header {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes hidden-header {
+    0% {}
+    100% {
+        opacity: 0.6;
+        background-color: #0e0e0e;
+        height: 40px;
+    }
+}
+
+
+
+@keyframes hidden-img {
+    0% {}
+    100% {
+        width: 40px;
+    }
+}
+
+@keyframes change-list {
+    0% {
+        color: #48e;
+    }
+    100% {
+        background-color: #0e0e0e;
+        color: #f0f0f0;
+    }
+}
+
+@keyframes reveal-main {
+    0% {
+        opacity: 0.6;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes reveal-proyects {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes reveal-elements {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
