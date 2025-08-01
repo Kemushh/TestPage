@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <link rel="stylesheet" href="styles/variables.css">
+    <link rel="stylesheet" href="styles/styles-header.css">
+    <link rel="stylesheet" href="styles/styles-main.css">
+    <link rel="stylesheet" href="styles/styles-footer.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="icon" href="img/ico/endstone.ico" type="image/ico">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aside Navbar</title>
+</head>
+<body>
+    <!------ Header content ------->
+    <header>
+        <nav class="header__nav">
+            <div class="header__picture-container">
+                <a href="https://mcpedl.com">
+                    <picture>
+                        <source
+                        srcset="img/small/mcpedllogo-small.png"
+                        media="(max-width: 1000px)"
+                        type="image/png">
+                        <img
+                        class="header__img"
+                        src="img/mcpedllogo.png"
+                        alt="No se pudo cargar la imagen"
+                        title="mcpedl"
+                        loading="eager">
+                    </picture>
+                </a> 
+                <a href="sidebar.html">
+                    <picture>
+                        <source
+                        srcset="img/small/logo-small.png"
+                        media="(max-width: 1000px)"
+                        type="image/png">
+                        <img
+                        class="header__img"
+                        src="img/logo.png"
+                        alt="No se pudo cargar la imagen"
+                        title="Logo de VanillaPlus"
+                        loading="eager">
+                    </picture>
+                </a>
+            </div>
+            <input class="header__input-checkbox" type="checkbox" id="input-checkbox">
+            <label class="header__icon-container" for="input-checkbox">
+                <svg
+                xmlns="http://www.w3.org/2000/svg" 
+                height="40px" 
+                viewBox="0 -960 960 960" 
+                width="40px" 
+                fill="#EFEFEF">
+                <path 
+                d="M120-240v-66.67h720V-240H120Zm0-206.67v-66.66h720v66.66H120Zm0-206.66V-720h720v66.67H120Z"/></svg>
+            </label>
+            <aside class="header__aside">
+                <nav class="header__aside-nav">
+                    <ul class="header__aside-list">
+                        <li class="header__aside-li">
+                            <a
+                            class="header__aside-link"
+                            href="#main-complement">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#EFEFEF"><path d="M448-259.33v-416q-43.67-28-94.08-43t-101.92-15q-37.33 0-73.5 8.66Q142.33-716 106.67-702v421.33Q139-294 176.83-300.33q37.84-6.34 75.17-6.34 51.38 0 100.02 11.84Q400.67-283 448-259.33ZM481.33-160q-50-38-108.66-58.67Q314-239.33 252-239.33q-38.36 0-75.35 9.66-36.98 9.67-72.65 25-22.4 11-43.2-2.33Q40-220.33 40-245.33v-469.34q0-13.66 6.5-25.33Q53-751.67 66-758q43.33-21.33 90.26-31.67Q203.19-800 252-800q74.67 0 129 18.67 54.33 18.66 114.33 55.66 9 5.34 14.17 13.67t5.17 20v432.67q48-23.67 94.83-35.5 46.83-11.84 98.5-11.84 37.33 0 75.83 6t69.5 16.67v-491q10.23 3.43 20.12 7.55 9.88 4.12 19.88 9.45 13 6.33 19.84 18 6.83 11.67 6.83 25.33v469.34q0 26.26-21.5 39.96t-43.17.7q-35-16-71.98-25.33-36.99-9.33-75.35-9.33-62 0-119.33 21-57.34 21-107.34 58.33Zm133.34-231.33v-442L753.33-880v443.33l-138.66 45.34Zm-337.34-105Z"/></svg>
+                                Información general
+                            </a>
+                        </li>
+                        <li class="header__aside-li">
+                            <a
+                            class="header__aside-link"
+                            href="#infomation-objects">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#EFEFEF"><path d="M446.67-163.67V-461l-260-150.33V-314l260 150.33Zm66.66 0 260-150.33v-298l-260 150.89v297.44ZM480-518l256.33-149L480-815.33 223-667l257 149ZM153.33-256q-15.83-9.28-24.58-24.48-8.75-15.19-8.75-33.19v-332.66q0-18 8.75-33.19 8.75-15.2 24.58-24.48l293.34-169q15.88-9 33.44-9 17.56 0 33.22 9l293.34 169q15.83 9.28 24.58 24.48 8.75 15.19 8.75 33.19v332.66q0 18-8.75 33.19-8.75 15.2-24.58 24.48L513.33-87q-15.88 9-33.44 9-17.56 0-33.22-9L153.33-256ZM480-480Z"/></svg>
+                                Información de objetos
+                            </a>
+                        </li>
+                        <li class="header__aside-li">
+                            <a 
+                            class="header__aside-link" 
+                            href="#information-monsters">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="40px" viewBox="0 -960 960 960" width="40px" fill="#EFEFEF"><path d="M327.33-82 266-107.33 325.33-251q-108.66-25.33-177-112.33Q80-450.33 80-561.49v-163.18q0-64.66 45.82-110Q171.65-880 236-880q18.92 0 36.13 5.17 17.2 5.16 34.54 12.5l235.33 97-150.67 56v70.66L840-353.33 880-160h-80l-38.67-82.67H554.67V-80H488v-162.67h-94L327.33-82Zm71.34-227.33h385.66l-88.33-56H398.4q-67.73 0-117.07-46.34Q232-458 232-525.33h66.67q0 39.66 29.37 66.5Q357.42-432 398.67-432h193l-267-170v-122.67q0-36.57-26.14-62.62-26.13-26.04-62.83-26.04t-62.87 25.83q-26.16 25.83-26.16 62.83v163.34q0 105 73.5 178.5t178.5 73.5Zm-162.55-382q-14.22 0-23.84-9.62-9.61-9.62-9.61-23.83 0-14.22 9.61-23.39 9.62-9.16 23.84-9.16 14.21 0 23.38 9.16 9.17 9.17 9.17 23.39 0 14.21-9.17 23.83-9.17 9.62-23.38 9.62Zm162.55 326Z"/></svg>
+                                Información de criaturas
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="header__account-container">
+                    <a href="#">
+                        <picture>
+                            <img
+                            class="header__img--account"
+                            src="img/account-img.jpeg"
+                            alt="Esta imagen no se ha podido cargar"
+                            title="*Nombre de usuario*"
+                            loading="lazy">
+                        </picture>
+                    </a>
+                    
+                </div>
+            </aside>
+        </nav>
+    </header>
+
+    <!------- Main Content ------>
+    <div class="main-wrapper">
+        <main>
+            <picture>
+                <source
+                srcset="img/small/ambient-small.png"
+                media="(max-width: 1000px)"
+                type="image/png">
+                <img
+                class="main__img main__img--ambient"
+                src="img/ambient.png"
+                alt="La imagen no pudo cargar"
+                title="Imagen del complemento"
+                loading="eager">
+            </picture>
+            <h1 id="main-complement">VanillaPlus</h1>
+            <p class="main__description">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. A, at accusamus autem amet non perspiciatis dignissimos magni assumenda necessitatibus deleniti officiis voluptate sapiente soluta et consectetur in accusantium. Dignissimos, nobis? Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quibusdam, placeat dolorum architecto quasi a perspiciatis est excepturi tempora officiis quos velit possimus aspernatur sint, id quae aliquid modi officia laboriosam! Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quasi incidunt, veritatis obcaecati vel aut asperiores. Corrupti sed commodi, ipsam in, culpa magni nostrum quae dolorum dolor maiores, sapiente nobis sint! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur, soluta impedit voluptas quaerat modi enim nam, iusto quis eligendi odit, ducimus earum! Perspiciatis veritatis deleniti alias hic necessitatibus! Quaerat, ex?
+            </p>
+            <section class="main__section">
+                <article class="main__article">
+                    <h2 class="main__h2-article" id="infomation-objects">Objetos</h2>
+                    <p class="main__description-article">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam similique facilis eque rept. Sunt fuga laudantium reiciendis, quis ecati facere illo tempora explicabo odio hic ratione facilis id fugiat.  lorem am nesciunt corporis. Quidem lorem harum nihil tenetur aut veniam repudiandae corporis similique?
+                    </p>
+                    <div class="main__content-wrapper">
+                        <div class="main__mc-content">
+                            <picture class="main__picture">
+                                <img
+                                class="main__img"
+                                src="img/soul.png"
+                                alt="La imagen no pudo cargar"
+                                title="Alma"
+                                loading="lazy">
+                            </picture>
+                            <h3 class="main__h3-content">Alma</h3>
+                            <p class="description-section">Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita vitae vero alias dolores? Labore ea error accusamus fuga sed ab eius optio tempora consectetur rem, praesentium quidem iure accusantium unde?</p>
+                        </div>
+                        <div class="main__mc-content">
+                            <picture class="main__picture">
+                                <img
+                                src="img/fragment.png"
+                                alt="La imagen no pudo cargar"
+                                class="main__img"
+                                title="Fragmento de ocarina"
+                                loading="lazy">
+                            </picture>
+                            <h3 class="main__h3-content h3-fragment">Fragmento de ocarina</h3>
+                            <p class="description-section">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae officia nesciunt corporis ab corrupti sunt ducimus molestiae, quo unde magnam soluta itaque delectus amet, fuga accusamus voluptatibus, eaque temporibus aliquam?</p>
+                        </div>
+                        <div class="main__mc-content">
+                            <picture class="main__picture">
+                                <img
+                                src="img/eye.png"
+                                alt="La imagen no pudo cargar"
+                                class="main__img"
+                                title="Ojo de ender verde"
+                                loading="lazy">
+                            </picture>
+                            <h3 class="main__h3-content">Ojo de ender verde</h3>
+                            <p class="description-section">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae officia nesciunt corporis ab corrupti sunt ducimus molestiae, quo unde magnam soluta itaque delectus amet, fuga accusamus voluptatibus, eaque temporibus aliquam?</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+            <section class="main__section">
+                <article class="main__article">
+                    <h2 class="main__h2-article" id="information-monsters">Monstruos</h2>
+                    <p class="main__description-article">
+                        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Exercitationem rerum, maxime minima repudiandae voluptatem minus aperiam quos quae quasi similique consectetur consequatur eos dignissimos temporibus dolorem harum voluptates tempore est.
+                    </p>
+                    <div class="main__content-wrapper">
+                        <div class="main__mc-content">
+                            <picture class="main__picture">
+                                <source
+                                media="(max-width: 1000px)"
+                                srcset="img/small/icezombie-small.png"
+                                type="image/png">
+                                <img
+                                src="img/icezombie.png"
+                                alt="La imagen no pudo cargar"
+                                class="main__img" 
+                                title="Zombi congelado"
+                                loading="lazy">
+                            </picture>
+                            <h3 class="main__h3-content">Zombi congelado</h3>
+                            <p class="description-section">Lorem ipsum dolor sit amet consectetur adipisicing elit. Blanditiis eligendi eum, praesentium consectetur nostrum est minus reprehenderit obcaecati libero, modi laboriosam vitae aliquam fugiat! Perspiciatis nihil sint dolor qui explicabo.</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+    <form>
+        
+    <!------ Footer content --------->
+    <footer class="footer-content">
+        <h2>Woas</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. In ipsam maiores cum corporis aspernatur, dolores velit rerum nostrum cumque impedit quisquam excepturi praesentium ipsum exercitationem libero sapiente, dicta voluptate ipsa.</p>
+    </footer>
+</body>
+</html>

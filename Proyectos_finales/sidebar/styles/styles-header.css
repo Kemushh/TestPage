@@ -1,0 +1,159 @@
+header {
+    grid-column: 1/2;
+    grid-row: 1/2;
+}
+
+.header__nav {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-main);
+    position: fixed;
+    top: 0;
+    animation: hidden-header both linear;
+    animation-timeline: scroll();
+    animation-range: 0 65%;
+    z-index: 30;
+}
+
+.header__input-checkbox {
+    display: none;
+}
+
+.header__icon-container {
+    position: absolute;
+    left: 3%;
+    z-index: 10;
+}
+
+.header__icon-container:hover {
+    animation: filter-effect .3s linear both;
+}
+
+.header__aside {
+    transition: width 0.9s;
+    width: 0;
+    position: absolute;
+    display: flex;
+    top: 0;
+    left: 0;
+    height: 100dvh;
+    background-color: var(--color-main);
+    justify-content: center;
+    align-items: center;
+    flex-flow: column;
+    overflow: hidden;
+}
+
+.header__aside-nav {
+    display: block;
+    transition: width 0.9s;
+    width: 0;
+    height: 50%;
+}
+
+.header__aside-list {
+    list-style: none;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    height: 100%;
+    justify-content: space-evenly;
+}
+
+.header__aside-list::selection {
+    background-color: transparent;
+}
+
+.header__aside-link {
+    color: var(--color-second);
+    text-decoration: none;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+    scroll-behavior: smooth;
+}
+
+.header__img--account {
+    width: 100%;
+    clip-path: circle(50% at 50% 50%);
+}
+
+.header__account-container {
+    justify-self: flex-end;
+    position: absolute;
+    bottom: 10%;
+    display: block;
+    transition: clip-path 0.9s;
+    clip-path: inset(0 100% 0 0);
+    width: 60px;
+}
+
+.header__input-checkbox:checked ~ .header__aside {
+    width: 300px;
+}
+
+.header__input-checkbox:checked ~ .header__aside > .header__aside-nav {
+    width: 80%;
+}
+
+.header__input-checkbox:checked ~ .header__aside > .header__account-container {
+    clip-path: inset(0 0 0 0);
+}
+
+.header__picture-container {
+    display: flex;
+    align-items: center;
+}
+
+.header__picture-container::selection {
+    background-color: transparent;
+}
+
+.header__img {
+    animation: hidden-img 1s linear both;
+    animation-timeline: scroll();
+    animation-range: 0 30%;
+}
+
+
+
+/*** Animaciones ***/
+@keyframes hidden-header {
+    from {
+        height: var(--height-header);
+    }
+    to {
+        height: 7dvh;
+        background-color: color-mix(in srgb, var(--color-main) 50%, #0005 50%);
+    }
+}
+
+@keyframes filter-effect {
+    from {
+        filter: drop-shadow(0 0 0 tranparent);
+    }
+    to {
+        filter: drop-shadow(0 0 10px #fff);
+        
+    }
+}
+
+@keyframes hidden-img {
+    from {
+        width: 100px;
+    }
+    to{
+        width: 75px;
+        opacity: .8;
+    }
+}
+
+/*** Media queries ***/
+
+@media screen and (max-width: 600px) {
+    .header__icon-container:hover {
+        animation: none;
+    }
+}

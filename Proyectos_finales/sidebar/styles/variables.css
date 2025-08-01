@@ -1,0 +1,33 @@
+:root {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    --color-main: #343434;
+    --color-second: #fefefe;
+    --color-section: #fff;
+    --color-article: #f0f0f0;
+    --height-header: 11dvh;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: var(--height-header) 1fr auto;
+    width: 100%;
+    height: 100dvh;
+    position: relative;
+    row-gap: 30px;
+}
+
+div, h1, h2, h3, body, html, main, header, footer, ul, li, p, nav, a {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    text-wrap: pretty;
+}
+
+h1, h2, h3 {
+    text-wrap: balance;
+}
+
+/** Arial label**/
