@@ -2,6 +2,7 @@
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     --color-main: #343434;
     --color-second: #fefefe;
+    --color-master: #e4e4e4;
     --color-section: #fff;
     --color-article: #f0f0f0;
     --height-header: 11dvh;
@@ -29,5 +30,3 @@ p {
 h1, h2, h3 {
     text-wrap: balance;
 }
-
-/** Arial label**/
