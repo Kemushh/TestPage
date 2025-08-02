@@ -84,10 +84,12 @@ header {
     justify-self: flex-end;
     position: absolute;
     bottom: 10%;
-    display: block;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
     transition: clip-path 0.9s;
     clip-path: inset(0 100% 0 0);
-    width: 60px;
+    width: 120px;
 }
 
 .header__input-checkbox:checked ~ .header__aside {
@@ -117,7 +119,22 @@ header {
     animation-range: 0 30%;
 }
 
+.header__checkbox--moon {
+    display: none;
+}
 
+.header__account-picture {
+    display: block;
+    width: 60px;
+}
+
+.header__icon-container-moon {
+    position: static;
+}
+
+.header__icon-container-moon:hover {
+    animation: filter-effect .3s linear both;
+}
 
 /*** Animaciones ***/
 @keyframes hidden-header {

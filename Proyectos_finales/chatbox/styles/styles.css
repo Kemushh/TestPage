@@ -1,0 +1,115 @@
+/*- body/variables -*/
+:root {
+    /** Variables **/
+    --main-red: #C73C3C;
+    --chat-red: #D05D5D;
+    --main-white: #fefefe;
+    --chat-white: #e2e2e2;
+    --text-color: #0e0e0e;
+}
+
+body {
+    /** Propiedades **/
+    background-color: var(--chat-white);
+    width: 100%;
+    height: auto;
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    padding: 18px 0;
+    box-sizing: border-box;
+}
+
+/*- Chatbox -*/
+.chatbox__container {
+    width: clamp(300px, 70%, 700px);
+    height: auto;
+    background: #fefefe;
+    border-radius: 17px;
+    display: flex;
+    flex-flow: column;
+    margin: auto;
+    padding-bottom: 40px;
+}
+
+/** Header chatbox **/
+.chatbox__header {
+    background-color: var(--chat-red);
+    display: grid;
+    grid-template-columns: 80px 1fr 80px;
+    grid-template-rows: 100px;
+    grid-template-areas:
+    "icon name options";
+    column-gap: 15px;
+    align-items: center;
+    border-radius: 15px 15px 0 0;
+    color: var(--main-white);
+}
+
+.chatbox__img-container {
+    grid-area: icon;
+    width: 50px;
+    justify-self: center;
+}
+
+.chatbox__img {
+    width: 100%;
+    clip-path: circle(50% at 50% 50%);
+}
+
+.chatbox__username {
+    grid-area: name;
+    font-size: 2em;
+}
+
+.chatbox__icon {
+    grid-area: options;
+}
+
+/** chatbox main **/
+
+.chatbox__main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-flow: column;
+    gap: 10px;
+    padding: 14px;
+    box-sizing: border-box;
+}
+
+.smg {
+    width: fit-content;
+    background-color: var(--chat-white);
+    border-radius: 15px;
+    padding: 6px;
+    align-self: flex-start;
+    position: relative;
+}
+
+.smg::after {
+    content: '';
+    width: 25px;
+    height: 25px;
+    background: var(--chat-white);
+    clip-path: polygon(46% 0, 0 100%, 100% 52%);
+    display: block;
+    position: absolute;
+    left: 0;
+    right: auto;
+    transform: translate(-10px) translateY(-10px);
+}
+
+.smg--self::after {
+    clip-path: polygon(57% 0, 88% 99%, 0 55%);
+    background: var(--chat-red);
+    right: 0;
+    left: auto;
+    transform: translate(10px) translateY(-10px);
+}
+
+.smg--self {
+    background: var(--chat-red);
+    color: var(--main-white);
+    align-self: flex-end;
+}

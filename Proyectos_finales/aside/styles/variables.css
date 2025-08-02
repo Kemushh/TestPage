@@ -6,6 +6,8 @@
     --color-section: #fff;
     --color-article: #f0f0f0;
     --height-header: 11dvh;
+    background: #fff;
+    transition: background-color .4s;
 }
 
 body {
@@ -16,6 +18,26 @@ body {
     height: 100dvh;
     position: relative;
     row-gap: 30px;
+}
+
+:root:has(.header__checkbox--moon:checked) {
+    animation: night-mode .1s both linear;
+    background-color: #5f5e5e;
+}
+
+@keyframes night-mode {
+    from {
+        --color-master: #e4e4e4;
+        --color-section: #fff;
+        --color-article: #f0f0f0;
+        color: var(--color-main);
+    }
+    to {
+        --color-master: #4e4e4e;
+        --color-section: #3d3d3d;
+        --color-article: #343434;
+        color: var(--color-second);
+    }
 }
 
 div, h1, h2, h3, body, html, main, header, footer, ul, li, p, nav, a {
