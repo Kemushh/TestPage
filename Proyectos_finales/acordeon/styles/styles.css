@@ -1,0 +1,148 @@
+/*--- body/variables ---*/
+:root {
+    --color-menu: #fefefe;
+    --color-container: #0e0e0e;
+    --color-hover: #f13248;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    min-height: 100dvh;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p, div, main, body, html, details, summary {
+    padding: 0;
+    margin: 0;
+}
+
+/*** acordeón style ***/
+.main-content {
+    width: clamp(300px, 500px, 700px);
+    height: auto;
+}
+
+.main-content h2 {
+    text-align: center;
+}
+
+.main__menu-container {
+    width: 80%;
+    margin: 10px auto;
+    background-color: color-mix(in srgb, var(--color-container) 30%, #fff 70%);
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.main__menu {
+    background-color: var(--color-menu);
+    height: auto;
+    display: flex;
+    flex-flow: column; 
+    justify-content: center;
+    box-sizing: border-box;
+    position: relative;
+    border-radius: 0 0 15px 15px;
+}
+
+.main__menu div {
+    background-color: var(--color-menu);
+    border-radius: 0 0 15px 15px;
+}
+
+:is(.main__content--auto, .main__content--manual) p {
+    font-size: .8em;
+    border-top: 1px solid var(--color-container);
+    margin: 5px 12px;
+}
+
+/*..................... label/divs/input ....................*/
+
+.main__menu input {
+    display: none;
+}
+
+.main__menu .main__content--manual {
+    
+    max-height: 0;
+    transition: max-height .7s;
+    overflow: hidden;
+    display: flex;
+}
+
+.main__menu input:checked ~ .main__content--manual {
+    max-height: 1000px;
+}
+
+.main__menu:has(input:checked)::before {
+    animation: none;
+}
+
+.main__menu:has(input:checked) label::after {
+    background-image: url("../img/arrow_drop_up.png");
+}
+
+/*............................ details/summary ....................*/
+
+.main__menu :is(summary,label) {
+    grid-column: 1/2;
+    grid-row: 1/2;
+    list-style: none;
+    position: relative;
+    color: var(--color-container);
+    padding: 7px;
+    cursor: pointer;
+}
+
+.main__menu :is(summary,label)::after, .main__menu::before {
+    content: '';
+    display: block;
+    position: absolute;
+    width: 40px;
+    height: 30px;
+}
+
+.main__menu :is(summary,label)::after {
+    top: 0;
+    right: 0;
+    background-image: url("../img/arrow_drop_down.png");
+    background-size: cover;
+}
+
+.main__menu[open] summary::after {
+    background-image: url("../img/arrow_drop_up.png");
+}
+
+.main__menu::before {
+    top: 0;
+    left: 0;
+    background-color: var(--color-hover);
+    width: 0;
+    height: 100%;
+    max-height: 32.39px;
+    border-radius: 0 15px 15px 15px;
+}
+
+.main__menu:hover::before {
+    animation: menu-hover 0.3s both;
+}
+
+.main__menu[open]::before {
+    animation: none;
+}
+
+.main__content--auto {
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+
+/*** aniamciones ***/
+@keyframes menu-hover {
+    to {
+        width: 100%;
+        border-radius: 0 0 15px 15px;
+    }
+}
