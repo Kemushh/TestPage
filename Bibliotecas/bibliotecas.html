@@ -1,16 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
+    <!--- resets ---->
+    <link rel="stylesheet" href="styles/normalize.css">
+    <!--- Bibliotecas ----->
+    <link
+	rel="stylesheet"
+	href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&icon_names=favorite,filter_alt">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,700&family=Be+Vietnam+Pro:ital,wght@1,100" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!--------- Estilos ---------->
+    <link rel="stylesheet" href="styles/styles.css">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <title>Uso de bibliotecas</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,400&family=Kaushan+Script&display=swap');
+    </style>
 </head>
 <body>
-    
-<span class="material-symbols-outlined">&#xE8B6;</span>
-<span class="material-symbols-outlined">&#xE88A;</span>
-<span class="material-symbols-outlined">&#xE8B8;</span>
-<span class="material-symbols-outlined">&#xE87D;</span>
+    <main>
+        <section class="main__fuente fuente--1">
+            <article>
+                <span class="material-symbols-outlined" >favorite</span>
+                <p class="animate__animated animate__bounceOut animate__delay-3s animate__infinite animate__slow">Fuente 1</p>
+            </article>
+        </section>
+        <section class="main__fuente fuente--2">
+            <article>
+                <span class="material-symbols-outlined">filter_alt</span>
+                <p class="animate__animated animate__bounceOut animate__delay-5s animate__steps-2 animate__faster">Fuente 2</p>
+            </article>
+        </section>
+        <section class="main__fuente fuente--3">
+            <article>
+                <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#F3F3F3"><path d="M270-289q-80 0-135-54.5T80-479q0-81 54.5-135.5T270-669q51 0 90 22t65 63h350q43.75 0 74.38 30.68Q880-522.65 880-478.82q0 43.82-30.62 74.32Q818.75-374 775-374H425q-26 41-65 63t-90 22Zm3-190Zm180 45h322q20 0 32.5-12.5T820-479q0-20-12.5-32.5T775-524H453q4 10 5.5 22t1.5 23q0 11-1.5 23t-5.5 22Zm-183 85q55 0 92.5-37.5T400-479q0-55-37.5-92.5T270-609q-55 0-92.5 37.5T140-479q0 55 37.5 92.5T270-349Z"/></svg>
+                <p class="animate__animated animate__bounceOut animate__delay-1s animate__infinite animate__fast">Fuente 3</p>
+            </article>
+        </section>
+        <section class="main__fuente fuente--4">
+            <article>
+                <svg xmlns="http://www.w3.org/2000/svg" height="48px" viewBox="0 -960 960 960" width="48px" fill="#F3F3F3"><path d="M213-175q-43.59-45-68.3-104Q120-338 120-400q0-73 25.5-133.5T222-645q35-35 87-59t122.5-37.5Q502-755 591-758.5t198 3.5q8 108 5.5 197.5t-16 160.75q-13.5 71.25-38 124.56Q716-218.87 680-183q-51 51-110 77T444-80q-69 0-126.5-23.5T213-175Zm103 0q25 17 58 26t69.92 9Q497-140 547-162t91-64q27-27 46-70.5t31-103Q727-459 731-534t0-165q-94-2-168.5 2.5T431-680q-57 12-98 30.5T266-604q-42 43-64 91t-22 98q0 48 20.5 100.5T251-230q53-98 127-176t157-123q-87 75-141 162.5T316-175Zm0 0Zm0 0Z"/></svg>
+                <p class="animate__animated animate__bounceOut animate__delay-2s animate__steps-5 animate__slowner">Fuente 4</p>
+            </article>
+        </section>
+        <section class="main__fuente fuente--5">
+            <article>
+                <picture>
+                    <img class="main__img" src="img/sentiment_dissatisfied_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="La imagen no se encuentra" type="image/svg+xml">
+                </picture>
+                <p class="animate__animated animate__bounceOut animate__delay-5s animate__infinite animate__faster">Fuente 5</p>
+            </article>
+        </section>
+        <section class="main__fuente fuente--6">
+            <article>
+                <picture>
+                    <img class="main__img" src="img/tab_close_inactive_24dp_F3F3F3_FILL0_wght400_GRAD0_opsz24.svg" alt="La imagen no se encuentra" type="image/svg+xml">
+                </picture>
+                <p class="animate__animated animate__bounceOut animate__delay-1s animate__steps-4 animate__slow">Fuente 6</p>
+            </article>
+        </section>
+    </main>
 </body>
 </html>
