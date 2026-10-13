@@ -1,7 +1,11 @@
 /*TODO: Termine el HTML de forma parcial, lo unico que faltaria seria su submit pero primero quiero terminar el aspecto y la lógica, ya luego agregare el submit en la lógica. */
 
 /*** Normlización ***/
+<<<<<<< HEAD
 html, body, header, main, section, article, ul, li, .iceCream-section, p, h2, h1, h3 {
+=======
+html, body, header, main, section, article, ul, li, h1, h2, h3, p, button, input {
+>>>>>>> b1b779b1de0077d1e7bdbd3c1a0758eef0cc2ea4
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -25,4 +29,11 @@ body {
 }
 
 /**** MAIN CONTENT ****/
+<<<<<<< HEAD
     
+=======
+.main-section {
+    display: flex;
+    flex-direction: row;
+}
+>>>>>>> b1b779b1de0077d1e7bdbd3c1a0758eef0cc2ea4
