@@ -22,4 +22,6 @@ def tombola():
     else:
         print("Usted no califica a la tombola")
 
+
+
 tombola()
