@@ -1,7 +1,7 @@
 /*TODO: Termine el HTML de forma parcial, lo unico que faltaria seria su submit pero primero quiero terminar el aspecto y la lógica, ya luego agregare el submit en la lógica. */
 
 /*** Normlización ***/
-html, body, header, main, section, article, ul, li {
+html, body, header, main, section, article, ul, li, h1, h2, h3, p, button, input {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -25,3 +25,7 @@ body {
 }
 
 /**** MAIN CONTENT ****/
+.main-section {
+    display: flex;
+    flex-direction: row;
+}

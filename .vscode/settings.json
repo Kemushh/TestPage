@@ -1,6 +1,6 @@
 {
     "liveServer.settings.port": 5501,
-    "liveServer.settings.CustomBrowser": "chrome",
+    "liveServer.settings.CustomBrowser": "firefox",
     "better-comments.tags": [
   {
     "tag": "!",
