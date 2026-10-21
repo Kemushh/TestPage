@@ -1,4 +1,5 @@
 import sqlite3
+import math
 
 connection = sqlite3.connect('C:/Users/kemus/Git/TestPage/python/escuela.db')
 
@@ -24,3 +25,15 @@ for row in rows:
 
 
 connection.close()
+
+
+
+
+def mult(x, y):
+    return  x * y
+
+
+print(mult(5, 2))
+
+
+
