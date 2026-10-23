@@ -29,7 +29,7 @@ def consultaFiltrada():
             prom = int(input("\nIngrese la cantidad a consultar\n"))
             filtroMayorQue(prom)
         case 4:
-
+            filtroCarreraMenu()
             
 def filtroComparacion(prom):
     connection = sqlite3.connect('C:/Users/kemus/Git/TestPage/python/escuela.db')
@@ -68,23 +68,21 @@ def filtroMenorQue(prom):
         print(f"\n=== No hay ningún estudiante con un promedio mayor a {prom} ===\n")
 
 def filtroCarreraMenu():
-    menu = (
-        "Ingrese la carrera a consultar\n"
-        "[1] Licenciatura en Administración y Dirección Estratégica\n"
-        "[2] Licenciatura en Arquitectura de Interiores\n"
-        "[3] Licenciatura en Ciencias de Datos para Negocios (Big Data)\n"
-        "[4] Licenciatura en Ciencias de la Educación\n"
-        "[5] Licenciatura en Ciencias del Deporte\n"
-        "[6] Licenciatura en Contaduría y Finanzas\n"
-        "[7] Licenciatura en Derecho\n"
-        "[8] Licenciatura en Diseño y Comunicación Gráfica\n"
-        "[9] Licenciatura en Gastronomía\n"
-        "[10] Licenciatura en Ingeniería en Sistemas y Tecnologías de la Información\n"
-        "[11] Licenciatura en Mercadotecnia y Publicidad\n"
-        "[12] Licenciatura en Psicopedagogía\n"
-        "[13] Licenciatura en Turismo\n"
-        
-    )
+    carreras = {
+        1: "Administración y Dirección Estratégica",
+        2: "Arquitectura de Interiores",
+        3: "Ciencias de Datos para Negocios (Big Data)",
+        4: "Ciencias de la Educación",
+        5: "Ciencias del Deporte",
+        6: "Contaduría y Finanzas",
+        7: "Derecho",
+        8: "Diseño y Comunicación Gráfica",
+        9: "Gastronomía",
+        10: "Ingeniería en Sistemas y Tecnologías de la Información",
+        11: "Mercadotecnia y Publicidad",
+        12: "Psicopedagogía",
+        13: "Turismo"
+    }
 
     x = True
     while x:
@@ -93,52 +91,9 @@ def filtroCarreraMenu():
         except ValueError:
             print("Error: Debe ingresar un número válido.")
             return
-
-        match prom:
-            case 1:
-                print("Seleccionó: Administración y Dirección Estratégica")
-                x = False
-            case 2:
-                print("Seleccionó: Arquitectura de Interiores")
-                x = False
-            case 3:
-                print("Seleccionó: Ciencias de Datos para Negocios (Big Data)")
-                x = False
-            case 4:
-                print("Seleccionó: Ciencias de la Educación")
-                x = False
-            case 5:
-                print("Seleccionó: Ciencias del Deporte")
-                x = False
-            case 6:
-                print("Seleccionó: Contaduría y Finanzas")
-                x = False
-            case 7:
-                print("Seleccionó: Derecho")
-                x = False
-            case 8:
-                print("Seleccionó: Diseño y Comunicación Gráfica")
-                x = False
-            case 9:
-                print("Seleccionó: Gastronomía")
-                x = False
-            case 10:
-                print("Seleccionó: Ingeniería en Sistemas y Tecnologías de la Información")
-                x = False
-            case 11:
-                print("Seleccionó: Mercadotecnia y Publicidad")
-                x = False
-            case 12:
-                print("Seleccionó: Psicopedagogía")
-                x = False
-            case 13:
-                print("Seleccionó: Turismo")
-                x = False
-            case _:
-                print("Opción fuera de rango.")
                 
 
-def filtroCarrera():
+def filtroCarrera(prom):
     connection = sqlite3.connect('C:/Users/kemus/Git/TestPage/python/escuela.db')
     commands = connection.cursor()
     commands.execute('''SELECT nombre, promedio, carrera FROM usuarios WHERE carrera = ?;''', (prom,))
