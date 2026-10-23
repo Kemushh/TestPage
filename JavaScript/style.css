@@ -1,11 +1,7 @@
 /*TODO: Termine el HTML de forma parcial, lo unico que faltaria seria su submit pero primero quiero terminar el aspecto y la lógica, ya luego agregare el submit en la lógica. */
 
 /*** Normlización ***/
-<<<<<<< HEAD
-html, body, header, main, section, article, ul, li, .iceCream-section, p, h2, h1, h3 {
-=======
 html, body, header, main, section, article, ul, li, h1, h2, h3, p, button, input {
->>>>>>> b1b779b1de0077d1e7bdbd3c1a0758eef0cc2ea4
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -29,11 +25,43 @@ body {
 }
 
 /**** MAIN CONTENT ****/
-<<<<<<< HEAD
     
-=======
 .main-section {
-    display: flex;
-    flex-direction: row;
+    width: 100%;
+    height: 100dvh;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
 }
->>>>>>> b1b779b1de0077d1e7bdbd3c1a0758eef0cc2ea4
+
+.iceCream-section {
+    display: grid;
+    grid-column: 1/4;
+    grid-template-columns: repeat(6, 1fr);
+
+    height: 100%;
+}
+
+.iceCream__article {
+    height: 100%;
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+}
+
+.price-section {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    
+}
+
+.controls-section {
+    grid-column: 2/4;
+    grid-row: 2/3;
+    margin: 30px;
+}
+
+#userMoney {
+    height: 30px;
+    width: 400px;
+    font-size: 20px;
+}
