@@ -1,6 +1,6 @@
 const heading = document.getElementById("waos");
 
-const usersCount = parseInt(str, prompt("Cantidad de personas"));
+const usersCount = parseInt(prompt("Cantidad de personas"));
 
 let users;
 
