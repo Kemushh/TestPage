@@ -2,11 +2,11 @@ import math
 
 def calcular_envio():
     print("")
-    subtotal = float(input("------------ Tienda en Línea ------------\n\nIngrese el subtotal de la compra"))
-    peso_real = float(input("Ingrese el peso real del paquete (en kg): "))
-    largo = float(input("Ingrese el largo de la caja (en cm): "))
-    ancho = float(input("Ingrese el ancho de la caja (en cm): "))
-    alto = float(input("Ingrese el alto de la caja (en cm): "))
+    subtotal = float(input("------------ Tienda en Línea ------------\n\nIngrese el subtotal de la compra\n\n"))
+    peso_real = float(input("\nIngrese el peso real del paquete (en kg)\n\n"))
+    largo = float(input("\nIngrese el largo de la caja \n\n"))
+    ancho = float(input("\nIngrese el ancho de la caja \n\n"))
+    alto = float(input("\nIngrese el alto de la caja \n\n"))
     
     peso_volumetrico = (largo * ancho * alto) / 5000
     
@@ -23,9 +23,9 @@ def calcular_envio():
         kg_extra = math.ceil(peso_cobrado - 1)
         costo_envio = 120 + (kg_extra * 35)
         
-    print("\n--- Resultados ---")
+    print("\n--- Resultados ---\n")
     if subtotal >= 999:
-        print(f"Envío gratis; se ahorró ${costo_envio}")
+        print(f"Envío gratis. Se ahorró ${costo_envio}")
     else:
         falta = 999 - subtotal
         if peso_cobrado <= 1:

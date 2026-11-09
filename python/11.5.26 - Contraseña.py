@@ -1,31 +1,30 @@
-def cambiar_password():
+def main():
     usuario_registrado = "ana.lopez"
     password_registrada = "Tabasco2026"
     
-    print("------------ Portal Escolar ------------")
-    usuario = input("Ingrese su usuario:\n").strip().lower()
+    usuario = input("------------ Portal Escolar ------------\n\nIngrese su usuario\n\n").strip().lower()
     
     if usuario != usuario_registrado:
-        print("Usuario no encontrado")
+        print("\nUsuario no encontrado\n")
     else:
-        actual = input("Ingrese su contraseña actual:\n")
+        actual = input("\nIngrese su contraseña actual\n\n")
         if actual != password_registrada:
-            print("Contraseña incorrecta")
+            print("\nContraseña incorrecta\n")
         else:
-            nueva = input("Ingrese la nueva contraseña:\n")
-            confirmacion = input("Confirme la nueva contraseña:\n")
+            nueva = input("\nIngrese la nueva contraseña:\n\n")
+            confirmacion = input("\nConfirme la nueva contraseña:\n\n")
             
             if len(nueva) < 8:
-                print(f"Rechazada: tiene menos de 8 caracteres (tiene {len(nueva)})")
+                print(f"\nRechazada, tiene menos de 8 caracteres (tiene {len(nueva)})")
             elif nueva == password_registrada:
-                print("Rechazada: la nueva contraseña es igual a la actual")
+                print("\nRechazada, la nueva contraseña es igual a la actual")
             elif nueva.lower() == usuario_registrado:
-                print("Rechazada: la contraseña es igual al nombre de usuario")
+                print("\nRechazada, la contraseña es igual al nombre de usuario")
             elif nueva.lower() == password_registrada.lower():
-                print("Rechazada: solo cambió mayúsculas o minúsculas respecto a la actual")
+                print("\nRechazada, solo cambió mayúsculas o minúsculas de la actual")
             elif nueva != confirmacion:
-                print("Rechazada: la confirmación no coincide")
+                print("\nRechazada, la confirmación no coincide")
             else:
-                print("¡Contraseña actualizada correctamente!")
+                print("\nContraseña actualizada")
 
-cambiar_password()
+main()

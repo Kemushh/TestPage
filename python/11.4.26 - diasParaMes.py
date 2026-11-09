@@ -1,10 +1,10 @@
 def dias_fin_mes():
-    print("------------ Calculadora de Fin de Mes ------------")
-    dia = int(input("Proporciona el día actual: "))
-    mes = int(input("Proporciona el mes actual (1-12): "))
-    actually_year = int(input("Proporciona el año actual: "))
+    print("")
+    dia = int(input("------------ Calculadora de Fin de Mes ------------\n\nProporciona el día actual\n\n"))
+    mes = int(input("\nProporciona el mes actual\n\n"))
+    actually_year = int(input("\nProporciona el año actual\n\n"))
     
-    print("\n--- Resultados ---")
+    print("\n--- Resultados ---\n\n")
     if mes < 1 or mes > 12:
         print("Mes no válido")
     else:
@@ -25,12 +25,12 @@ def dias_fin_mes():
                 dias_mes = 30
                 
         if dia < 1 or dia > dias_mes:
-            print(f"Día no válido: este mes tiene {dias_mes} días")
+            print(f"\nDía no válido: este mes tiene {dias_mes} días\n")
         else:
             faltan = dias_mes - dia
             if faltan == 0:
-                print("¡Hoy es fin de mes! Día de pago.")
+                print("\nFin de mes. Día de pago.\n")
             else:
-                print(f"El mes tiene {dias_mes} días; faltan {faltan}")
+                print(f"\nEl mes tiene {dias_mes} días y faltan {faltan}\n")
 
 dias_fin_mes()

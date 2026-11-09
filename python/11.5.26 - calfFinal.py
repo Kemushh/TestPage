@@ -1,17 +1,16 @@
-def calcular_calificacion():
-    print("------------ Evaluación Ordinaria ------------")
-    total_clases = int(input("Ingrese el total de clases del curso: "))
-    asistencias = int(input("Ingrese la cantidad de asistencias del alumno: "))
+def main():
+    total_clases = int(input("------------ Examenes ------------\n\nIngrese el total de clases del curso\n\n"))
+    asistencias = int(input("\nIngrese la cantidad de asistencias del alumno\n\n"))
     
     porcentaje_asistencia = (asistencias / total_clases) * 100
     
     if porcentaje_asistencia < 80:
-        print("\n--- Resultados ---")
-        print(f"Asistencia de {porcentaje_asistencia:.1f}%: extraordinario por faltas")
+        print(f"\n--- Resultados ---\n\nAsistencia de {porcentaje_asistencia:.1f}%, extraordinario por faltas")
     else:
-        p1 = float(input("Ingrese la calificación del parcial 1: "))
-        p2 = float(input("Ingrese la calificación del parcial 2: "))
-        examen_final = float(input("Ingrese la calificación del examen final: "))
+        
+        p1 = float(input("\nIngrese la calificación del parcial 1\n\n"))
+        p2 = float(input("\nIngrese la calificación del parcial 2\n\n"))
+        examen_final = float(input("\nIngrese la calificación del examen final\n\n"))
         
         promedio = (p1 * 0.30) + (p2 * 0.30) + (examen_final * 0.40)
         calificacion = round(promedio, 1)
@@ -19,13 +18,13 @@ def calcular_calificacion():
         print("\n--- Resultados ---")
         if calificacion >= 6.0:
             if calificacion >= 9.5:
-                print(f"Asistencia {porcentaje_asistencia:.1f}% | Calificación {calificacion:.1f}: aprobado y candidato a reconocimiento")
+                print(f"Asistencia {porcentaje_asistencia:.1f}%\nCalificación {calificacion:.1f}\naprobado y candidato a reconocimiento")
             else:
-                print(f"Asistencia {porcentaje_asistencia:.1f}% | Calificación {calificacion:.1f}: aprobado")
+                print(f"Asistencia {porcentaje_asistencia:.1f}%\nCalificación {calificacion:.1f}\naprobado")
         elif calificacion >= 5.0:
             falta = 6.0 - calificacion
-            print(f"Calificación {calificacion:.1f}: extraordinario, le faltó {falta:.1f}")
+            print(f"Calificación {calificacion:.1f}\nSe va aextraordinario\nle faltó {falta:.1f}")
         else:
-            print(f"Calificación {calificacion:.1f}: recursa la materia")
+            print(f"Calificación {calificacion:.1f}\nReprobado")
 
-calcular_calificacion()
+main()
