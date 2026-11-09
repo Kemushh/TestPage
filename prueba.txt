@@ -1,0 +1,307 @@
+[33mcommit 7a96739a1cc7c190f6ab0f4ac9a53ad12becc712[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Kenneth <kemushh01@gmail.com>
+Date:   Sun Nov 8 19:04:56 2026 -0600
+
+    Change 55
+
+[1mdiff --git a/python/11.4.26 - Tienda.py b/python/11.4.26 - Tienda.py[m
+[1mindex 16a3c14c91..22b220f9c8 100644[m
+[1m--- a/python/11.4.26 - Tienda.py[m	
+[1m+++ b/python/11.4.26 - Tienda.py[m	
+[36m@@ -2,11 +2,11 @@[m [mimport math[m
+ [m
+ def calcular_envio():[m
+     print("")[m
+[31m-    subtotal = float(input("------------ Tienda en Línea ------------\n\nIngrese el subtotal de la compra"))[m
+[31m-    peso_real = float(input("Ingrese el peso real del paquete (en kg): "))[m
+[31m-    largo = float(input("Ingrese el largo de la caja (en cm): "))[m
+[31m-    ancho = float(input("Ingrese el ancho de la caja (en cm): "))[m
+[31m-    alto = float(input("Ingrese el alto de la caja (en cm): "))[m
+[32m+[m[32m    subtotal = float(input("------------ Tienda en Línea ------------\n\nIngrese el subtotal de la compra\n\n"))[m
+[32m+[m[32m    peso_real = float(input("\nIngrese el peso real del paquete (en kg)\n\n"))[m
+[32m+[m[32m    largo = float(input("\nIngrese el largo de la caja \n\n"))[m
+[32m+[m[32m    ancho = float(input("\nIngrese el ancho de la caja \n\n"))[m
+[32m+[m[32m    alto = float(input("\nIngrese el alto de la caja \n\n"))[m
+     [m
+     peso_volumetrico = (largo * ancho * alto) / 5000[m
+     [m
+[36m@@ -23,9 +23,9 @@[m [mdef calcular_envio():[m
+         kg_extra = math.ceil(peso_cobrado - 1)[m
+         costo_envio = 120 + (kg_extra * 35)[m
+         [m
+[31m-    print("\n--- Resultados ---")[m
+[32m+[m[32m    print("\n--- Resultados ---\n")[m
+     if subtotal >= 999:[m
+[31m-        print(f"Envío gratis; se ahorró ${costo_envio}")[m
+[32m+[m[32m        print(f"Envío gratis. Se ahorró ${costo_envio}")[m
+     else:[m
+         falta = 999 - subtotal[m
+         if peso_cobrado <= 1:[m
+[1mdiff --git a/python/11.4.26 - diasParaMes.py b/python/11.4.26 - diasParaMes.py[m
+[1mindex 7e0a38c57c..0647eeddce 100644[m
+[1m--- a/python/11.4.26 - diasParaMes.py[m	
+[1m+++ b/python/11.4.26 - diasParaMes.py[m	
+[36m@@ -1,10 +1,10 @@[m
+ def dias_fin_mes():[m
+[31m-    print("------------ Calculadora de Fin de Mes ------------")[m
+[31m-    dia = int(input("Proporciona el día actual: "))[m
+[31m-    mes = int(input("Proporciona el mes actual (1-12): "))[m
+[31m-    actually_year = int(input("Proporciona el año actual: "))[m
+[32m+[m[32m    print("")[m
+[32m+[m[32m    dia = int(input("------------ Calculadora de Fin de Mes ------------\n\nProporciona el día actual\n\n"))[m
+[32m+[m[32m    mes = int(input("\nProporciona el mes actual\n\n"))[m
+[32m+[m[32m    actually_year = int(input("\nProporciona el año actual\n\n"))[m
+     [m
+[31m-    print("\n--- Resultados ---")[m
+[32m+[m[32m    print("\n--- Resultados ---\n\n")[m
+     if mes < 1 or mes > 12:[m
+         print("Mes no válido")[m
+     else:[m
+[36m@@ -25,12 +25,12 @@[m [mdef dias_fin_mes():[m
+                 dias_mes = 30[m
+                 [m
+         if dia < 1 or dia > dias_mes:[m
+[31m-            print(f"Día no válido: este mes tiene {dias_mes} días")[m
+[32m+[m[32m            print(f"\nDía no válido: este mes tiene {dias_mes} días\n")[m
+         else:[m
+             faltan = dias_mes - dia[m
+             if faltan == 0:[m
+[31m-                print("¡Hoy es fin de mes! Día de pago.")[m
+[32m+[m[32m                print("\nFin de mes. Día de pago.\n")[m
+             else:[m
+[31m-                print(f"El mes tiene {dias_mes} días; faltan {faltan}")[m
+[32m+[m[32m                print(f"\nEl mes tiene {dias_mes} días y faltan {faltan}\n")[m
+ [m
+ dias_fin_mes()[m
+\ No newline at end of file[m
+[1mdiff --git "a/python/11.5.26 - Contrase\303\261a.py" "b/python/11.5.26 - Contrase\303\261a.py"[m
+[1mindex a76dc63bee..3bbca22820 100644[m
+[1m--- "a/python/11.5.26 - Contrase\303\261a.py"[m	
+[1m+++ "b/python/11.5.26 - Contrase\303\261a.py"[m	
+[36m@@ -1,31 +1,30 @@[m
+[31m-def cambiar_password():[m
+[32m+[m[32mdef main():[m
+     usuario_registrado = "ana.lopez"[m
+     password_registrada = "Tabasco2026"[m
+     [m
+[31m-    print("------------ Portal Escolar ------------")[m
+[31m-    usuario = input("Ingrese su usuario:\n").strip().lower()[m
+[32m+[m[32m    usuario = input("------------ Portal Escolar ------------\n\nIngrese su usuario\n\n").strip().lower()[m
+     [m
+     if usuario != usuario_registrado:[m
+[31m-        print("Usuario no encontrado")[m
+[32m+[m[32m        print("\nUsuario no encontrado\n")[m
+     else:[m
+[31m-        actual = input("Ingrese su contraseña actual:\n")[m
+[32m+[m[32m        actual = input("\nIngrese su contraseña actual\n\n")[m
+         if actual != password_registrada:[m
+[31m-            print("Contraseña incorrecta")[m
+[32m+[m[32m            print("\nContraseña incorrecta\n")[m
+         else:[m
+[31m-            nueva = input("Ingrese la nueva contraseña:\n")[m
+[31m-            confirmacion = input("Confirme la nueva contraseña:\n")[m
+[32m+[m[32m            nueva = input("\nIngrese la nueva contraseña:\n\n")[m
+[32m+[m[32m            confirmacion = input("\nConfirme la nueva contraseña:\n\n")[m
+             [m
+             if len(nueva) < 8:[m
+[31m-                print(f"Rechazada: tiene menos de 8 caracteres (tiene {len(nueva)})")[m
+[32m+[m[32m                print(f"\nRechazada, tiene menos de 8 caracteres (tiene {len(nueva)})")[m
+             elif nueva == password_registrada:[m
+[31m-                print("Rechazada: la nueva contraseña es igual a la actual")[m
+[32m+[m[32m                print("\nRechazada, la nueva contraseña es igual a la actual")[m
+             elif nueva.lower() == usuario_registrado:[m
+[31m-                print("Rechazada: la contraseña es igual al nombre de usuario")[m
+[32m+[m[32m                print("\nRechazada, la contraseña es igual al nombre de usuario")[m
+             elif nueva.lower() == password_registrada.lower():[m
+[31m-                print("Rechazada: solo cambió mayúsculas o minúsculas respecto a la actual")[m
+[32m+[m[32m                print("\nRechazada, solo cambió mayúsculas o minúsculas de la actual")[m
+             elif nueva != confirmacion:[m
+[31m-                print("Rechazada: la confirmación no coincide")[m
+[32m+[m[32m                print("\nRechazada, la confirmación no coincide")[m
+             else:[m
+[31m-                print("¡Contraseña actualizada correctamente!")[m
+[32m+[m[32m                print("\nContraseña actualizada")[m
+ [m
+[31m-cambiar_password()[m
+\ No newline at end of file[m
+[32m+[m[32mmain()[m
+\ No newline at end of file[m
+[1mdiff --git a/python/11.5.26 - Viaje.py b/python/11.5.26 - Viaje.py[m
+[1mindex 8efda8c475..e7404c1e95 100644[m
+[1m--- a/python/11.5.26 - Viaje.py[m	
+[1m+++ b/python/11.5.26 - Viaje.py[m	
+[36m@@ -1,24 +1,21 @@[m
+ import math[m
+ [m
+ def calcular_gasolina():[m
+[31m-    print("------------ Calculadora de Viaje ------------")[m
+[31m-    rendimiento = float(input("Ingrese el rendimiento del auto (km por litro): "))[m
+[31m-    litros = float(input("Ingrese los litros actuales en el tanque: "))[m
+[31m-    distancia = float(input("Ingrese la distancia del viaje (en km): "))[m
+[31m-    precio = float(input("Ingrese el precio por litro de gasolina: "))[m
+[32m+[m[32m    rendimiento = float(input("------------ Calculadora de Viaje ------------\n\nIngrese el rendimiento del auto\n\n"))[m
+[32m+[m[32m    litros = float(input("\nIngrese la cantidad en litos de gasolina\n\n"))[m
+[32m+[m[32m    distancia = float(input("\nIngrese la distancia del viaje\n\n"))[m
+[32m+[m[32m    precio = float(input("\nIngrese el precio por litro de gasolina\n\n"))[m
+     [m
+     autonomia = litros * rendimiento[m
+     [m
+[31m-    print("\n--- Resultados ---")[m
+[32m+[m[32m    print("\n----- Datos de salida -----\n")[m
+     if autonomia >= distancia:[m
+         sobra = autonomia - distancia[m
+[31m-        print(f"Llega con {sobra:.0f} km de sobra")[m
+[31m-        if sobra < 50:[m
+[31m-            print("Aviso: Llegarás en reserva (menos de 50 km de autonomía restante).")[m
+[32m+[m[32m        print(f"Llega con {sobra:.0f} km de sobra, con reserva")[m
+     else:[m
+         falta_km = distancia - autonomia[m
+         litros_cargar = math.ceil((falta_km + 50) / rendimiento)[m
+         costo_total = litros_cargar * precio[m
+[31m-        print(f"No llega: faltan {falta_km:.0f} km; cargar {litros_cargar} L por ${costo_total:.2f}")[m
+[32m+[m[32m        print(f"No llega, faltan {falta_km:.0f} km, se necesita cargar {litros_cargar} L por ${costo_total:.2f}")[m
+ [m
+ calcular_gasolina()[m
+\ No newline at end of file[m
+[1mdiff --git a/python/11.5.26 - cajeroAutomatico.py b/python/11.5.26 - cajeroAutomatico.py[m
+[1mindex 085137f2e9..d1d9ad967c 100644[m
+[1m--- a/python/11.5.26 - cajeroAutomatico.py[m	
+[1m+++ b/python/11.5.26 - cajeroAutomatico.py[m	
+[36m@@ -1,49 +1,48 @@[m
+[31m-def cajero_automatico():[m
+[31m-    print("------------ Cajero Automático ------------")[m
+[31m-    saldo = float(input("Ingrese su saldo disponible: "))[m
+[31m-    retirado_hoy = float(input("Ingrese el monto ya retirado hoy: "))[m
+[31m-    answer = input("¿La tarjeta es de este banco? [s] [n]: ").strip().lower()[m
+[31m-    retiro = int(input("Ingrese el monto a retirar: "))[m
+[32m+[m[32mdef main():[m
+[32m+[m[32m    saldo = float(input("------------ Cajero Automático ------------\n\nIngrese su saldo disponible\n\n"))[m
+[32m+[m[32m    retirado_hoy = float(input("\nIngrese el monto ya retirado hoy\n\n"))[m
+[32m+[m[32m    answer = input("\nLa tarjeta es de este banco?\n\n[Si] s\n[No] n\n\n").strip().lower()[m
+[32m+[m[32m    retiro = int(input("\nIngrese el monto a retirar\n\n"))[m
+     [m
+     comision = 0.0[m
+     if answer == 'n':[m
+         comision = 30.0[m
+[31m-        print("Aviso: Se aplicará una comisión de $30 por uso de otro banco.")[m
+[32m+[m[32m        print("\n== Se aplicará una comisión de $30 por uso de otro banco ==")[m
+         [m
+     print("\n--- Resultados ---")[m
+     if retiro <= 0:[m
+[31m-        print("El monto a retirar debe ser mayor que cero.")[m
+[32m+[m[32m        print("\nEl monto a retirar debe ser mayor que cero")[m
+     elif retiro % 100 != 0:[m
+[31m-        print("Operación cancelada: no es múltiplo de 100.")[m
+[32m+[m[32m        print("\nOperación cancelada. No es múltiplo de 100")[m
+     elif (retirado_hoy + retiro) > 9000:[m
+         disponible_hoy = 9000 - retirado_hoy[m
+[31m-        print(f"Excede el límite diario; aún puede retirar ${disponible_hoy:.0f}")[m
+[32m+[m[32m        print(f"\nExcede el límite diario. No puede retirar ${disponible_hoy:.0f}")[m
+     elif (retiro + comision) > saldo:[m
+         necesita = retiro + comision[m
+[31m-        print(f"Fondos insuficientes: necesita ${necesita:.0f}")[m
+[32m+[m[32m        print(f"\nFondos insuficientes. Necesita ${necesita:.0f}")[m
+     else:[m
+         saldo_restante = saldo - (retiro + comision)[m
+         [m
+[31m-        billetes_500 = retiro // 500[m
+[32m+[m[32m        quinientos_billetes = retiro // 500[m
+         resto = retiro % 500[m
+         [m
+[31m-        billetes_200 = resto // 200[m
+[32m+[m[32m        docientos_billetes = resto // 200[m
+         resto = resto % 200[m
+         [m
+[31m-        billetes_100 = resto // 100[m
+[32m+[m[32m        cien_billetes = resto // 100[m
+         [m
+         desglose = ""[m
+[31m-        if billetes_500 > 0:[m
+[31m-            desglose += f"{billetes_500} x $500"[m
+[31m-        if billetes_200 > 0:[m
+[32m+[m[32m        if quinientos_billetes > 0:[m
+[32m+[m[32m            desglose += f"{quinientos_billetes} x $500"[m
+[32m+[m[32m        if docientos_billetes > 0:[m
+             if desglose != "":[m
+                 desglose += ", "[m
+[31m-            desglose += f"{billetes_200} x $200"[m
+[31m-        if billetes_100 > 0:[m
+[32m+[m[32m            desglose += f"{docientos_billetes} x $200"[m
+[32m+[m[32m        if cien_billetes > 0:[m
+             if desglose != "":[m
+                 desglose += ", "[m
+[31m-            desglose += f"{billetes_100} x $100"[m
+[32m+[m[32m            desglose += f"{cien_billetes} x $100"[m
+             [m
+[31m-        print(f"Billetes entregados: {desglose}; saldo ${saldo_restante:.0f}")[m
+[32m+[m[32m        print(f"\nEntregados: {desglose}\n\nsaldo ${saldo_restante:.0f}")[m
+ [m
+[31m-cajero_automatico()[m
+\ No newline at end of file[m
+[32m+[m[32mmain()[m
+\ No newline at end of file[m
+[1mdiff --git a/python/11.5.26 - calfFinal.py b/python/11.5.26 - calfFinal.py[m
+[1mindex 19cc35a32b..c983d26696 100644[m
+[1m--- a/python/11.5.26 - calfFinal.py[m	
+[1m+++ b/python/11.5.26 - calfFinal.py[m	
+[36m@@ -1,17 +1,16 @@[m
+[31m-def calcular_calificacion():[m
+[31m-    print("------------ Evaluación Ordinaria ------------")[m
+[31m-    total_clases = int(input("Ingrese el total de clases del curso: "))[m
+[31m-    asistencias = int(input("Ingrese la cantidad de asistencias del alumno: "))[m
+[32m+[m[32mdef main():[m
+[32m+[m[32m    total_clases = int(input("------------ Examenes ------------\n\nIngrese el total de clases del curso\n\n"))[m
+[32m+[m[32m    asistencias = int(input("\nIngrese la cantidad de asistencias del alumno\n\n"))[m
+     [m
+     porcentaje_asistencia = (asistencias / total_clases) * 100[m
+     [m
+     if porcentaje_asistencia < 80:[m
+[31m-        print("\n--- Resultados ---")[m
+[31m-        print(f"Asistencia de {porcentaje_asistencia:.1f}%: extraordinario por faltas")[m
+[32m+[m[32m        print(f"\n--- Resultados ---\n\nAsistencia de {porcentaje_asistencia:.1f}%, extraordinario por faltas")[m
+     else:[m
+[31m-        p1 = float(input("Ingrese la calificación del parcial 1: "))[m
+[31m-        p2 = float(input("Ingrese la calificación del parcial 2: "))[m
+[31m-        examen_final = float(input("Ingrese la calificación del examen final: "))[m
+[32m+[m[41m        [m
+[32m+[m[32m        p1 = float(input("\nIngrese la calificación del parcial 1\n\n"))[m
+[32m+[m[32m        p2 = float(input("\nIngrese la calificación del parcial 2\n\n"))[m
+[32m+[m[32m        examen_final = float(input("\nIngrese la calificación del examen final\n\n"))[m
+         [m
+         promedio = (p1 * 0.30) + (p2 * 0.30) + (examen_final * 0.40)[m
+         calificacion = round(promedio, 1)[m
+[36m@@ -19,13 +18,13 @@[m [mdef calcular_calificacion():[m
+         print("\n--- Resultados ---")[m
+         if calificacion >= 6.0:[m
+             if calificacion >= 9.5:[m
+[31m-                print(f"Asistencia {porcentaje_asistencia:.1f}% | Calificación {calificacion:.1f}: aprobado y candidato a reconocimiento")[m
+[32m+[m[32m                print(f"Asistencia {porcentaje_asistencia:.1f}%\nCalificación {calificacion:.1f}\naprobado y candidato a reconocimiento")[m
+             else:[m
+[31m-                print(f"Asistencia {porcentaje_asistencia:.1f}% | Calificación {calificacion:.1f}: aprobado")[m
+[32m+[m[32m                print(f"Asistencia {porcentaje_asistencia:.1f}%\nCalificación {calificacion:.1f}\naprobado")[m
+         elif calificacion >= 5.0:[m
+             falta = 6.0 - calificacion[m
+[31m-            print(f"Calificación {calificacion:.1f}: extraordinario, le faltó {falta:.1f}")[m
+[32m+[m[32m            print(f"Calificación {calificacion:.1f}\nSe va aextraordinario\nle faltó {falta:.1f}")[m
+         else:[m
+[31m-            print(f"Calificación {calificacion:.1f}: recursa la materia")[m
+[32m+[m[32m            print(f"Calificación {calificacion:.1f}\nReprobado")[m
+ [m
+[31m-calcular_calificacion()[m
+\ No newline at end of file[m
+[32m+[m[32mmain()[m
+\ No newline at end of file[m
+[1mdiff --git a/python/11.6.26 - Prueba.py b/python/11.6.26 - Prueba.py[m
+[1mnew file mode 100644[m
+[1mindex 0000000000..3bbb05d88e[m
+[1m--- /dev/null[m
+[1m+++ b/python/11.6.26 - Prueba.py[m	
+[36m@@ -0,0 +1,7 @@[m
+[32m+[m
+[32m+[m
+[32m+[m[32mnumbers = int(input("\nIngrese conteo\n"))[m
+[32m+[m
+[32m+[m[32mfor x in range(numbers):[m
+[32m+[m[32m    for i in range(numbers-x):[m
+[32m+[m[32m        print(f"{i+1}\n")[m
+\ No newline at end of file[m
